@@ -1,0 +1,57 @@
+[
+ {
+  "section": "assistant",
+  "q": "Was Susan Bennett paid by Apple for Siri?",
+  "a": "No. She was paid an hourly rate by ScanSoft in 2005 and has had nothing further for Siri, according to Entrepreneur."
+ },
+ {
+  "section": "assistant",
+  "q": "Who was the British voice of Siri?",
+  "a": "Jon Briggs. His recordings had been made for ScanSoft, and the voice was named Daniel."
+ },
+ {
+  "section": "assistant",
+  "q": "Has Amazon confirmed who voices Alexa?",
+  "a": "No. Brad Stone named Nina Rolle in a 2021 book, and Amazon neither confirmed nor denied it."
+ },
+ {
+  "section": "assistant",
+  "q": "What does \"I'd blush if I could\" refer to?",
+  "a": "It was Siri's old answer to a sexual insult. UNESCO used it as the title of a 2019 report on gender bias in voice assistants."
+ },
+ {
+  "section": "making",
+  "q": "What is concatenative speech?",
+  "a": "Speech built by joining up recorded pieces, from whole phrases down to fragments of a single sound."
+ },
+ {
+  "section": "making",
+  "q": "What does STI mean for loudspeakers?",
+  "a": "Speech transmission index, a score from 0 to 1. Around 0.5 is acceptable for announcements and below 0.42 is unsuitable."
+ },
+ {
+  "section": "making",
+  "q": "Can I listen to all the ScotRail announcements?",
+  "a": "ScotRail released its station recordings in 2022, as 2,440 clips once split up, and 3,373 on-train files in 2023."
+ },
+ {
+  "section": "rights",
+  "q": "Why did Tesco change its self-checkout voice?",
+  "a": "Shoppers told it in 2015 that the messages were shouty and irritating."
+ },
+ {
+  "section": "rights",
+  "q": "How did the TikTok voice lawsuit end?",
+  "a": "Bev Standing and TikTok settled in September 2021. The terms were not disclosed."
+ },
+ {
+  "section": "rights",
+  "q": "Did Scarlett Johansson win a case against OpenAI?",
+  "a": "No. She hired lawyers, and OpenAI paused the Sky voice in May 2024 while denying it was a copy."
+ },
+ {
+  "section": "rights",
+  "q": "What happened to Lehrman v. Lovo?",
+  "a": "A judge let several state-law claims proceed in July 2025. Lovo filed for bankruptcy in May 2026 and the case was put on hold."
+ }
+]

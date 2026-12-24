@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://announcer.cold.fyi/sitemap.xml

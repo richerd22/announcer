@@ -1,0 +1,50 @@
+[
+ {
+  "term": "Silent airport",
+  "definition": "An airport that drops terminal-wide boarding calls and relies on screens, keeping emergency messages.",
+  "section": "airport",
+  "source_url": "https://airport.h5mag.com/air_mar18/shhhh_is_the_day_of_the_airport_announcer_over"
+ },
+ {
+  "term": "White zone",
+  "definition": "The curb at Los Angeles International Airport set aside for loading and unloading passengers.",
+  "section": "airport",
+  "source_url": "https://community.southwest.com/t5/Blog/Flashback-Fridays-California-Girls-Meet-quot-Airplane-quot-at/m-p/39589"
+ },
+ {
+  "term": "Bitching Betty",
+  "definition": "Pilots' slang for a female voice in a cockpit warning system. The male version is Barking Bob.",
+  "section": "cockpit",
+  "source_url": "https://thereader.mitpress.mit.edu/bitching-betty-speaks-how-talking-machines-got-their-gendered-voices"
+ },
+ {
+  "term": "Nagging Nora",
+  "definition": "The Royal Air Force's name for the same thing.",
+  "section": "cockpit",
+  "source_url": "https://www.bloomberg.com/features/2016-voice-of-the-fa-18-super-hornet/"
+ },
+ {
+  "term": "Controlled flight into terrain",
+  "definition": "The accident in which a working aircraft is flown into the ground by a crew who don't realize it.",
+  "section": "cockpit",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "term": "Ground proximity warning system",
+  "definition": "Equipment that watches an aircraft's height and calls out when the ground is too close.",
+  "section": "cockpit",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "term": "Dead reckoning",
+  "definition": "Working out where a vehicle is from its speed and direction since a known point. Early car navigation used it.",
+  "section": "satnav",
+  "source_url": "https://en.wikipedia.org/wiki/Car_navigation_system"
+ },
+ {
+  "term": "Advanced voice",
+  "definition": "TomTom's name for a synthetic voice that can pronounce street names and signs.",
+  "section": "satnav",
+  "source_url": "https://download.tomtom.com/open/manuals/app_for_iphone/html/en-gb/Voice.htm"
+ }
+]

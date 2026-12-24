@@ -1,0 +1,714 @@
+[
+ {
+  "name": "Marcel Laporte (Radiolo)",
+  "kind": "Clock",
+  "year": "1933",
+  "place": "France",
+  "detail": "Radio presenter and first voice of the Paris speaking clock, used until 1965.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Cor Hoogendam",
+  "kind": "Clock",
+  "year": "1934",
+  "place": "Netherlands",
+  "detail": "Voice of the 1934 Dutch speaking clock known as Tante Cor.",
+  "source_url": "https://www.cryptomuseum.com/phone/atr/index.htm"
+ },
+ {
+  "name": "Jack Barrowcliffe",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Rock Island dispatcher who won the U.S. train-calling championship.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "Joe Lahr",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Burlington train caller, runner-up in the 1935 train-calling contest.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "Jane Cain",
+  "kind": "Clock",
+  "year": "1936",
+  "place": "United Kingdom",
+  "detail": "Exchange operator at Croydon, full name Ethel Jane Cain. First voice of the UK clock, until 1963.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Emmanuil Tobiash",
+  "kind": "Clock",
+  "year": "1937",
+  "place": "Moscow, Russia",
+  "detail": "Actor and first voice of the Moscow speaking clock.",
+  "source_url": "https://vm.ru/society/298804-vremya-zhenskoe"
+ },
+ {
+  "name": "The Voder",
+  "kind": "Phone",
+  "year": "1939",
+  "place": "New York World's Fair",
+  "detail": "Bell Labs' talking machine, played from a keyboard. Helen Harper was its best-known operator.",
+  "source_url": "https://www.smithsonianmag.com/smart-news/meet-pedro-voder-first-electronic-machine-talk-180963516/"
+ },
+ {
+  "name": "Mary Moore",
+  "kind": "Phone",
+  "year": "1948",
+  "place": "United States",
+  "detail": "Early Audichron time voice, noted for giving nine and five two syllables each.",
+  "source_url": "https://clickamericana.com/topics/science-technology/call-the-speaking-clock-for-the-time-anytime-1957"
+ },
+ {
+  "name": "Don Elliott Heald",
+  "kind": "Clock",
+  "year": "1950",
+  "place": "WWV radio, United States",
+  "detail": "Believed to be the original voice of WWV's time announcements, used until August 1991.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "Joanne Daniels",
+  "kind": "Phone",
+  "year": "1950s",
+  "place": "Northern California, United States",
+  "detail": "The time lady of Northern California. Recorded her announcements in one paid session. Died in 2023.",
+  "source_url": "https://kqed.org/news/11853891"
+ },
+ {
+  "name": "Gordon Gow",
+  "kind": "Clock",
+  "year": "1953",
+  "place": "Australia",
+  "detail": "Paid £100 to record the first mechanized Australian talking clock, nicknamed George.",
+  "source_url": "https://www.australiangeographic.com.au/?p=120874"
+ },
+ {
+  "name": "Joan Elms",
+  "kind": "Cockpit",
+  "year": "1960s",
+  "place": "Convair B-58 Hustler",
+  "detail": "Actress and singer whose taped warnings earned the crew nickname Sexy Sally.",
+  "source_url": "https://hushkit.net/2018/02/05/f-15-pilot-shares-the-history-of-bitchin-betty/"
+ },
+ {
+  "name": "Oswald Laurence",
+  "kind": "Railway",
+  "year": "late 1960s or early 1970s",
+  "place": "Embankment station, London",
+  "detail": "Theatre actor who recorded the Northern line warning. Removed in 2012 and restored in 2013 after his widow asked about it.",
+  "source_url": "https://ltmuseum.co.uk/blog/mind-gap-story-embankment-stations-announcement"
+ },
+ {
+  "name": "Pat Simmons",
+  "kind": "Clock",
+  "year": "1963",
+  "place": "United Kingdom",
+  "detail": "London telephone exchange supervisor. Second voice of the UK clock, until 1985.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Jane Barbe",
+  "kind": "Phone",
+  "year": "1963",
+  "place": "United States",
+  "detail": "Voice of time lines, wrong-number recordings, WWVH and early Octel voicemail. The 1963 start is Boing Boing's date.",
+  "source_url": "https://boingboing.net/2022/12/16/you-can-still-call-a-phone-number-and-be-told-the-time-by-the-u-s-naval-observatory.html"
+ },
+ {
+  "name": "Henri Thoillière",
+  "kind": "Clock",
+  "year": "1965",
+  "place": "France",
+  "detail": "Postal worker who voiced the second version of the French clock. His identity was long kept secret.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Peter Lodge",
+  "kind": "Railway",
+  "year": "c. 1968-1969",
+  "place": "London Underground",
+  "detail": "Sound engineer whose own recording of \"Mind the gap\" was used after an actor wanted royalties.",
+  "source_url": "https://ltmuseum.co.uk/blog/mind-gap-story-embankment-stations-announcement"
+ },
+ {
+  "name": "Kim Crow",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "F-15 Eagle",
+  "detail": "Actress who recorded the F-15's warnings and became the original Bitching Betty.",
+  "source_url": "https://thereader.mitpress.mit.edu/bitching-betty-speaks-how-talking-machines-got-their-gendered-voices"
+ },
+ {
+  "name": "Meike Baart-Verhaest",
+  "kind": "Airport",
+  "year": "1978",
+  "place": "Amsterdam Schiphol",
+  "detail": "Live announcer from 1978 to 2005. Her recorded Dutch carried on after she retired.",
+  "source_url": "https://news.schiphol.com/this-is-the-voice-of-schiphol-english/"
+ },
+ {
+  "name": "Chris Lohner",
+  "kind": "Railway",
+  "year": "1979",
+  "place": "Austrian railways",
+  "detail": "Television presenter. Replaced by a computer voice in 2011 and brought back in digital form in 2015.",
+  "source_url": "https://wien.orf.at/news/stories/2923475/"
+ },
+ {
+  "name": "Carolyn Hopkins",
+  "kind": "Airport",
+  "year": "1980s",
+  "place": "Airports worldwide, including O'Hare, JFK and Incheon",
+  "detail": "Records short snippets that computers assemble into announcements. Counts of her airports run from 110 to more than 250.",
+  "source_url": "https://www.bangordailynews.com/2016/01/10/bangor/from-a-tiny-studio-in-maine-her-voice-is-heard-around-the-world/"
+ },
+ {
+  "name": "Betty and Vernon",
+  "kind": "Airport",
+  "year": "1980",
+  "place": "Los Angeles International Airport",
+  "detail": "Characters in the film Airplane!, played by the married couple who had recorded the airport's real curbside announcements.",
+  "source_url": "https://www.moviemaker.com/airplane-behind-the-scenes-stories/5/"
+ },
+ {
+  "name": "Pat Fleet",
+  "kind": "Phone",
+  "year": "1980s",
+  "place": "United States",
+  "detail": "AT&T voice who also recorded many disconnected-number messages. Boing Boing dates her time-line role to 1983.",
+  "source_url": "https://boingboing.net/2022/12/16/you-can-still-call-a-phone-number-and-be-told-the-time-by-the-u-s-naval-observatory.html"
+ },
+ {
+  "name": "Simone Hérault",
+  "kind": "Railway",
+  "year": "1981",
+  "place": "French railway stations",
+  "detail": "Former FIP radio presenter chosen by the SNCF at an audition.",
+  "source_url": "https://www.connexionfrance.com/article/French-news/Meet-woman-behind-voice-of-French-train-announcements-for-40-years"
+ },
+ {
+  "name": "Eric Moody",
+  "kind": "Cockpit",
+  "year": "1982",
+  "place": "British Airways flight 009",
+  "detail": "Captain who told passengers that all four engines of their 747 had stopped.",
+  "source_url": "https://www.airlineratings.com/articles/miracle-escape"
+ },
+ {
+  "name": "Sarla Chaudhary",
+  "kind": "Railway",
+  "year": "1982",
+  "place": "Mumbai and Central Railway stations, India",
+  "detail": "Picked from hundreds of candidates as an announcer, and made permanent in 1986.",
+  "source_url": "https://thebetterindia.com/133145/meet-sarla-chaudhary-the-woman-who-has-been-making-all-the-local-mumbai-train-announcements"
+ },
+ {
+  "name": "Brian Cobby",
+  "kind": "Clock",
+  "year": "1985",
+  "place": "United Kingdom",
+  "detail": "Actor, and the first man in the job. Third permanent voice of the UK clock, until 2007.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "María Jesús Álvarez",
+  "kind": "Railway",
+  "year": "1986",
+  "place": "Madrid Metro",
+  "detail": "Says the station names. Returned at 87 to record a new one in 2025.",
+  "source_url": "https://inspain.news/?p=45461"
+ },
+ {
+  "name": "Javier Dotú",
+  "kind": "Railway",
+  "year": "1986",
+  "place": "Madrid Metro",
+  "detail": "Says \"Próxima estación\" before María Jesús Álvarez names the stop.",
+  "source_url": "https://www.xataka.com/magnet/quienes-son-las-voces-detras-de-los-grandes-metros-del-mundo"
+ },
+ {
+  "name": "Back Seat Driver",
+  "kind": "Sat nav",
+  "year": "1989",
+  "place": "MIT Media Lab, Boston area",
+  "detail": "Prototype navigation aid that gave directions by synthesized speech and had no screen.",
+  "source_url": "https://www.media.mit.edu/speech/old/papers/1989/davis_VNIS89_backseat_driver.pdf"
+ },
+ {
+  "name": "Richard Peach",
+  "kind": "Clock",
+  "year": "1990",
+  "place": "Australia",
+  "detail": "Broadcaster who voiced the Australian clock from 1990 until it closed in 2019.",
+  "source_url": "https://www.ideas.org.au/blog/times-up-talking-clock.html"
+ },
+ {
+  "name": "Tim Bentinck",
+  "kind": "Railway",
+  "year": "1990",
+  "place": "Piccadilly line, London",
+  "detail": "Actor who plays David Archer in The Archers. Heard on the line until 2006.",
+  "source_url": "https://bethcollier.substack.com/p/the-gorgeous-voice-behind-mind-the"
+ },
+ {
+  "name": "Phil Sayer",
+  "kind": "Railway",
+  "year": "early 1990s",
+  "place": "British stations and the London Underground",
+  "detail": "Announced trains at many stations, chiefly in southern and western England, and recorded the Tube's safety messages.",
+  "source_url": "https://en.wikipedia.org/wiki/Phil_Sayer"
+ },
+ {
+  "name": "Celia Drummond",
+  "kind": "Railway",
+  "year": "1990s",
+  "place": "British stations and trains",
+  "detail": "Often paired with Phil Sayer. As Celia Humphris she sang with the folk rock band Trees.",
+  "source_url": "https://en.wikipedia.org/wiki/Celia_Humphris"
+ },
+ {
+  "name": "Jack Fox",
+  "kind": "Airport",
+  "year": "1991",
+  "place": "US airports",
+  "detail": "Louisville radio personality hired when airports wanted a male voice for security messages after the first Gulf War.",
+  "source_url": "https://viewfromthewing.com/you-cant-visit-the-airport-now-but-you-can-still-hear-its-voice/"
+ },
+ {
+  "name": "Sylvie Behr",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "France",
+  "detail": "Actress who alternated with an unnamed male actor on the last version of the French clock.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Lee Rodgers",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "WWV radio, United States",
+  "detail": "Chosen because his voice was close to his predecessor's, after listeners complained about a different replacement.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "John Doyle",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "WWV radio, United States",
+  "detail": "Briefly the voice of WWV in 1991. Listeners complained that he sounded unlike his predecessor.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "Cheri Chan Yu-yan",
+  "kind": "Railway",
+  "year": "1994",
+  "place": "MTR, Hong Kong",
+  "detail": "Voice of the recorded messages that replaced drivers on the intercom.",
+  "source_url": "https://amp.scmp.com/news/hong-kong/article/1731267/mind-gap-meet-woman-behind-those-mtr-announcements"
+ },
+ {
+  "name": "Leslie Shook",
+  "kind": "Cockpit",
+  "year": "About 1996",
+  "place": "F/A-18 Hornet and Super Hornet",
+  "detail": "Worked in video production at McDonnell Douglas and was coaching a voice actor when she got the job.",
+  "source_url": "https://www.npr.org/transcripts/471077856"
+ },
+ {
+  "name": "Joan Kenley",
+  "kind": "Phone",
+  "year": "By 1996",
+  "place": "Nortel voicemail, North America",
+  "detail": "Actress turned psychologist, nicknamed Meridian Mary for her work on Nortel phone systems.",
+  "source_url": "https://pbxbook.com/vmail/mermail/mermail-faq.html"
+ },
+ {
+  "name": "Sandy Carroll",
+  "kind": "Railway",
+  "year": "about 1996",
+  "place": "Washington Metro",
+  "detail": "Recorded the \"Doors closing\" messages used until 2006.",
+  "source_url": "https://www.voanews.com/a/a-13-doors-are-closing-on-metro-message-contest/323608.html"
+ },
+ {
+  "name": "Lee Crooks",
+  "kind": "Railway",
+  "year": "1998",
+  "place": "Chicago L trains and buses",
+  "detail": "Milwaukee voice actor. First heard on trains in 2000 and buses in 2003.",
+  "source_url": "https://blockclubchicago.org/2023/09/22/the-voice-of-the-cta-hits-25-year-milestone-of-telling-us-where-we-are/"
+ },
+ {
+  "name": "Karen Jacobsen",
+  "kind": "Sat nav",
+  "year": "2002",
+  "place": "Garmin, TomTom, Navman and Mio devices",
+  "detail": "Australian singer who recorded more than 50 hours of material in New York. Smithsonian magazine dates the job to 2000.",
+  "source_url": "https://languagelog.ldc.upenn.edu/nll/?p=62704"
+ },
+ {
+  "name": "Charlie Pellett",
+  "kind": "Railway",
+  "year": "by 2002",
+  "place": "New York City Subway",
+  "detail": "Bloomberg Radio anchor who says \"Stand clear of the closing doors, please.\"",
+  "source_url": "https://www.bloomberg.com/company/press/stand-clear-of-the-closing-doors-please"
+ },
+ {
+  "name": "Lenny Henry",
+  "kind": "Clock",
+  "year": "2003",
+  "place": "United Kingdom",
+  "detail": "Comedian who was a temporary voice from March 10 to 23, 2003, for Sport Relief.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Donna Burke",
+  "kind": "Railway",
+  "year": "2003 or 2004",
+  "place": "Tokaido Shinkansen, Japan",
+  "detail": "Australian singer and voice actor who does the English announcements.",
+  "source_url": "https://www.donnaburke.com/metalgear-1"
+ },
+ {
+  "name": "John Cleese",
+  "kind": "Sat nav",
+  "year": "2005",
+  "place": "TomTom",
+  "detail": "Announced on June 29, 2005 as a downloadable voice.",
+  "source_url": "https://corporate.tomtom.com/news-releases/news-release-details/tomtom-fishes-out-wanda-ful-deal-john-cleese/"
+ },
+ {
+  "name": "Susan Bennett",
+  "kind": "Assistant",
+  "year": "2005",
+  "place": "iPhones in the United States",
+  "detail": "The first American Siri. She recorded for ScanSoft in July 2005 and did not know Apple would use it.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Fletcher Mathers",
+  "kind": "Railway",
+  "year": "About 2005",
+  "place": "ScotRail trains",
+  "detail": "The on-train voice for 20 years. She said she learned of her replacement by an AI voice from a friend.",
+  "source_url": "https://www.inkl.com/news/scotrail-to-change-controversial-ai-voice-announcer-after-backlash"
+ },
+ {
+  "name": "Elinor Hamilton",
+  "kind": "Railway",
+  "year": "2005",
+  "place": "London Underground stations",
+  "detail": "Voice artist for the platform announcements. She was asked to audition after the Tube approached Phil Sayer.",
+  "source_url": "https://20k.org/episodes/mindthegap"
+ },
+ {
+  "name": "Randi Miller",
+  "kind": "Railway",
+  "year": "2006",
+  "place": "Washington Metro",
+  "detail": "Beat 1,258 others in an unpaid contest while working at a Lexus dealership.",
+  "source_url": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/021606_RptbyGeneralManagerBoardDigest.pdf"
+ },
+ {
+  "name": "Sara Mendes da Costa",
+  "kind": "Clock",
+  "year": "2007",
+  "place": "United Kingdom",
+  "detail": "Fourth permanent voice of the UK clock, until 2016. Chosen in a BT competition.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-the-search-for-the-new-voice-of-the-bt-speaking-clock-begins-1528460"
+ },
+ {
+  "name": "Emma Clarke",
+  "kind": "Railway",
+  "year": "until 2007",
+  "place": "London Underground trains",
+  "detail": "Voice artist on Tube trains. Lost further work in 2007 after a newspaper interview.",
+  "source_url": "https://nzherald.co.nz/world/voice-of-subway-sacked-for-saying-tube-dreadful/R5Y45QAHZU47OENJYRCMFL2ROE"
+ },
+ {
+  "name": "Susan Bigioni",
+  "kind": "Railway",
+  "year": "2007",
+  "place": "Toronto subway",
+  "detail": "Transit commission communications assistant who recorded the station names.",
+  "source_url": "https://torontolife.com/?p=4061"
+ },
+ {
+  "name": "Cheryl Bome",
+  "kind": "Railway",
+  "year": "2007",
+  "place": "Toronto buses and streetcars",
+  "detail": "Transit commission administrative assistant who recorded about 5,500 files.",
+  "source_url": "https://spacing.ca/toronto/?p=2559"
+ },
+ {
+  "name": "Homer Simpson",
+  "kind": "Sat nav",
+  "year": "2009",
+  "place": "TomTom",
+  "detail": "Directions recorded by Dan Castellaneta and sold at £7.95.",
+  "source_url": "https://www.chortle.co.uk/news/2009/06/17/9106/homering_device"
+ },
+ {
+  "name": "Gloria Loyola",
+  "kind": "Railway",
+  "year": "2009",
+  "place": "Santiago Metro, Chile",
+  "detail": "Announces the stations and gives passenger instructions.",
+  "source_url": "https://www.t13.cl/noticia/nacional/conoce-gloria-loyola-agradable-voz-del-metro-santiago-hace-mas-10-anos-3-8-2023"
+ },
+ {
+  "name": "Jon Briggs",
+  "kind": "Assistant",
+  "year": "2011",
+  "place": "iPhones in the United Kingdom",
+  "detail": "The first British Siri, a recorded voice named Daniel.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Karen Jacobsen",
+  "kind": "Assistant",
+  "year": "2011",
+  "place": "iPhones in Australia",
+  "detail": "The first Australian Siri. She says the recording took almost 50 hours, at no more than four hours a day.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Bernie Wagenblast",
+  "kind": "Railway",
+  "year": "by 2012",
+  "place": "New York City Subway",
+  "detail": "Recorded roughly 1,000 phrases that computers combine into announcements.",
+  "source_url": "https://bronx.news12.com/the-voice-of-the-subway-meet-bernie-wagenblast-the-person-behind-the-mtas-most-familiar-announcement"
+ },
+ {
+  "name": "Helena Breck",
+  "kind": "Shop",
+  "year": "2014 or earlier",
+  "place": "Self-service tills in Britain",
+  "detail": "The British actor who recorded \"Unexpected item in bagging area.\"",
+  "source_url": "https://newstalk.com/moncrieff/seans-opening-story-unexpected-item-in-bagging-area-695747"
+ },
+ {
+  "name": "Morgan Freeman",
+  "kind": "Sat nav",
+  "year": "2016",
+  "place": "Waze",
+  "detail": "Added to promote the film London Has Fallen. Waze called him one of its most requested voices.",
+  "source_url": "https://www.ibtimes.co.uk/morgan-freeman-will-now-guide-you-home-waze-sat-nav-1545475"
+ },
+ {
+  "name": "Alan Steadman",
+  "kind": "Clock",
+  "year": "2016",
+  "place": "United Kingdom",
+  "detail": "Retired civil servant from Dundee and fifth permanent voice of the UK clock.",
+  "source_url": "https://www.geo.tv/latest/120247-BT-Speaking-Clock-gets-a-new-voice-at-80"
+ },
+ {
+  "name": "John Legend",
+  "kind": "Assistant",
+  "year": "2018",
+  "place": "Google Assistant",
+  "detail": "A celebrity voice announced in May 2018. Software extended his recordings to cover answers he had not read.",
+  "source_url": "https://fortune.com/2018/05/08/google-assistant-voices-john-legend/"
+ },
+ {
+  "name": "Bev Standing",
+  "kind": "Assistant",
+  "year": "2018",
+  "place": "TikTok text-to-speech",
+  "detail": "A Canadian voice actor who sued in 2021, alleging the app used recordings she made for translation. The case was settled.",
+  "source_url": "https://amp.cbc.ca/lite/story/1.6024369"
+ },
+ {
+  "name": "Issa Rae",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Google Assistant, United States",
+  "detail": "A limited-time celebrity voice that handled selected questions.",
+  "source_url": "https://blog.google/products-and-platforms/products/assistant/hey-google-talk-issa/"
+ },
+ {
+  "name": "Q",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Released online by a group led by Copenhagen Pride",
+  "detail": "A gender-neutral voice made by altering the pitch of one recorded speaker.",
+  "source_url": "https://techradar.com/news/the-problem-with-alexa-whats-the-solution-to-sexist-voice-assistants"
+ },
+ {
+  "name": "Amanda Holden",
+  "kind": "Shop",
+  "year": "2019",
+  "place": "Marks & Spencer self-service tills",
+  "detail": "A judge on Britain's Got Talent who voiced the store's tills.",
+  "source_url": "https://www.pressreader.com/uk/the-scottish-mail-on-sunday/20190421/281616716769272"
+ },
+ {
+  "name": "Chris Wells",
+  "kind": "Railway",
+  "year": "by 2020",
+  "place": "JR East platforms, Japan",
+  "detail": "English-language platform announcer.",
+  "source_url": "https://soranews24.com/2020/02/12/japanese-rail-and-shinkansen-bullet-train-announcers-come-together-for-series-of-cute-videos/amp"
+ },
+ {
+  "name": "Christelle Ciari",
+  "kind": "Railway",
+  "year": "by 2020",
+  "place": "Tokyo trains, including the Yamanote Line",
+  "detail": "English-language voice on board.",
+  "source_url": "https://soranews24.com/2020/02/12/japanese-rail-and-shinkansen-bullet-train-announcers-come-together-for-series-of-cute-videos/amp"
+ },
+ {
+  "name": "Heiko Grauel",
+  "kind": "Railway",
+  "year": "2020",
+  "place": "German railway stations",
+  "detail": "Spent 60 hours in a studio so that software could build announcements from his voice.",
+  "source_url": "https://www.deutschebahn.com/de/warten_am_bahnhof-6878042"
+ },
+ {
+  "name": "Radi Prince",
+  "kind": "Airport",
+  "year": "2021",
+  "place": "Minneapolis-St. Paul Airport",
+  "detail": "Delta gate agent, one of 10 airport employees chosen to record announcements.",
+  "source_url": "https://www.npr.org/2021/08/02/1023637171/workers-at-a-minnesota-airport-are-the-ones-making-pa-announcements"
+ },
+ {
+  "name": "Izzy",
+  "kind": "Shop",
+  "year": "2022",
+  "place": "Tesco self-service tills",
+  "detail": "A customer who won a TikTok contest to voice the tills.",
+  "source_url": "https://heart.co.uk/lifestyle/tesco-new-self-checkout-voice"
+ },
+ {
+  "name": "Alison McKay",
+  "kind": "Railway",
+  "year": "2022 or earlier",
+  "place": "ScotRail stations",
+  "detail": "Credited as the voice of the station announcements that ScotRail released as audio in 2022.",
+  "source_url": "https://scotrail.datasette.io/"
+ },
+ {
+  "name": "Sky",
+  "kind": "Assistant",
+  "year": "2023",
+  "place": "ChatGPT",
+  "detail": "A voice by an unnamed actor, paused in May 2024 after Scarlett Johansson objected to the resemblance.",
+  "source_url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen/"
+ },
+ {
+  "name": "Iona",
+  "kind": "Railway",
+  "year": "2025",
+  "place": "ScotRail trains",
+  "detail": "A ReadSpeaker synthetic voice. Gayanne Potter says it was built from recordings she made in 2021 without her consent to this use.",
+  "source_url": "https://www.railmagazine.com/news/2025/05/28/no-plans-for-scotrail-to-remove-ai-voice-used-on-trains-without-permission"
+ },
+ {
+  "name": "Vannessa Sloan",
+  "kind": "Railway",
+  "year": "2025",
+  "place": "ScotRail Class 380 trains",
+  "detail": "A ScotRail employee whose recordings, made over 18 sessions, became the synthetic voice that followed Iona.",
+  "source_url": "https://www.holyrood.com/news/view,scotrail-launches-new-ai-announcer"
+ },
+ {
+  "name": "Erica Lane",
+  "kind": "Cockpit",
+  "year": "",
+  "place": "F-16 Fighting Falcon",
+  "detail": "Used by General Dynamics, the F-16's maker.",
+  "source_url": "https://hushkit.net/2018/02/05/f-15-pilot-shares-the-history-of-bitchin-betty/"
+ },
+ {
+  "name": "Sue Milne",
+  "kind": "Cockpit",
+  "year": "",
+  "place": "Eurofighter Typhoon",
+  "detail": "Named as the Typhoon's voice by a retired F-15 pilot's blog. A Polish technology site credits Kim Crow instead.",
+  "source_url": "https://pwoodford.net/blog/?p=18410"
+ },
+ {
+  "name": "Brian Blessed",
+  "kind": "Sat nav",
+  "year": "",
+  "place": "TomTom",
+  "detail": "Signed after a Facebook campaign that reached 25,772 members.",
+  "source_url": "https://PocketGPSWorld.com/Brian-Blessed-coming-to-a-TomTom-near-you-soon-241.php"
+ },
+ {
+  "name": "Billy Connolly",
+  "kind": "Sat nav",
+  "year": "",
+  "place": "TomTom",
+  "detail": "Scottish comedian added to a list that included Snoop Dogg and Dennis Hopper.",
+  "source_url": "https://www.siliconrepublic.com/gear/let-billy-connolly-navigate-you-on-the-tomtom"
+ },
+ {
+  "name": "Nina Rolle",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Amazon Echo and other Alexa devices",
+  "detail": "Named as the voice of Alexa by the journalist Brad Stone in 2021. Neither she nor Amazon confirmed or denied it.",
+  "source_url": "https://voicebot.ai/2021/05/12/alexas-original-human-voice-actor-uncovered-in-new-book/"
+ },
+ {
+  "name": "Antonia Flynn",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Google Assistant",
+  "detail": "Reported to be the main voice of Google Assistant after a Reddit user tracked her down. Google names no one.",
+  "source_url": "https://www.slashgear.com/this-is-the-real-voice-behind-google-assistant-22708374"
+ },
+ {
+  "name": "Jen Taylor",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Microsoft Cortana",
+  "detail": "She played Cortana in the Halo games and was brought in for the assistant named after the character.",
+  "source_url": "https://www.discovermagazine.com/how-scientists-are-bringing-our-ai-assistants-to-life-18086"
+ },
+ {
+  "name": "Tanya Rich",
+  "kind": "Shop",
+  "year": "",
+  "place": "The lift in the BT Tower, London",
+  "detail": "A British voice actor who has also recorded on-hold messages for company telephone systems.",
+  "source_url": "https://bristolcreativeindustries.com/members/tanya-rich-limited/"
+ },
+ {
+  "name": "Vivien Searcy",
+  "kind": "Shop",
+  "year": "",
+  "place": "The lift at Magasin III museum",
+  "detail": "Recorded the lift announcements in English and Swedish.",
+  "source_url": "https://www.voices.com/blog/?p=21677"
+ },
+ {
+  "name": "Alison McKay",
+  "kind": "Railway",
+  "year": "",
+  "place": "ScotRail stations, Scotland",
+  "detail": "Her full set of announcements was released by ScotRail and transcribed by volunteers.",
+  "source_url": "https://scotrail.datasette.io/"
+ },
+ {
+  "name": "Ingo Ruff",
+  "kind": "Railway",
+  "year": "",
+  "place": "Berlin S-Bahn and German trains",
+  "detail": "Also the model for a synthetic voice made by Nuance for Deutsche Bahn.",
+  "source_url": "https://www.nuance.com/asset/de_de/collateral/enterprise/case-study/cs-nuance-deutsche-bahn-en-us.pdf"
+ }
+]

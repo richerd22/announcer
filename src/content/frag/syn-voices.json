@@ -1,0 +1,170 @@
+[
+ {
+  "name": "Susan Bennett",
+  "kind": "Assistant",
+  "year": "2005",
+  "place": "iPhones in the United States",
+  "detail": "The first American Siri. She recorded for ScanSoft in July 2005 and did not know Apple would use it.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Jon Briggs",
+  "kind": "Assistant",
+  "year": "2011",
+  "place": "iPhones in the United Kingdom",
+  "detail": "The first British Siri, a recorded voice named Daniel.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Karen Jacobsen",
+  "kind": "Assistant",
+  "year": "2011",
+  "place": "iPhones in Australia",
+  "detail": "The first Australian Siri. She says the recording took almost 50 hours, at no more than four hours a day.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397"
+ },
+ {
+  "name": "Nina Rolle",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Amazon Echo and other Alexa devices",
+  "detail": "Named as the voice of Alexa by the journalist Brad Stone in 2021. Neither she nor Amazon confirmed or denied it.",
+  "source_url": "https://voicebot.ai/2021/05/12/alexas-original-human-voice-actor-uncovered-in-new-book/"
+ },
+ {
+  "name": "Antonia Flynn",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Google Assistant",
+  "detail": "Reported to be the main voice of Google Assistant after a Reddit user tracked her down. Google names no one.",
+  "source_url": "https://www.slashgear.com/this-is-the-real-voice-behind-google-assistant-22708374"
+ },
+ {
+  "name": "Jen Taylor",
+  "kind": "Assistant",
+  "year": "",
+  "place": "Microsoft Cortana",
+  "detail": "She played Cortana in the Halo games and was brought in for the assistant named after the character.",
+  "source_url": "https://www.discovermagazine.com/how-scientists-are-bringing-our-ai-assistants-to-life-18086"
+ },
+ {
+  "name": "John Legend",
+  "kind": "Assistant",
+  "year": "2018",
+  "place": "Google Assistant",
+  "detail": "A celebrity voice announced in May 2018. Software extended his recordings to cover answers he had not read.",
+  "source_url": "https://fortune.com/2018/05/08/google-assistant-voices-john-legend/"
+ },
+ {
+  "name": "Issa Rae",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Google Assistant, United States",
+  "detail": "A limited-time celebrity voice that handled selected questions.",
+  "source_url": "https://blog.google/products-and-platforms/products/assistant/hey-google-talk-issa/"
+ },
+ {
+  "name": "Q",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Released online by a group led by Copenhagen Pride",
+  "detail": "A gender-neutral voice made by altering the pitch of one recorded speaker.",
+  "source_url": "https://techradar.com/news/the-problem-with-alexa-whats-the-solution-to-sexist-voice-assistants"
+ },
+ {
+  "name": "Helena Breck",
+  "kind": "Shop",
+  "year": "2014 or earlier",
+  "place": "Self-service tills in Britain",
+  "detail": "The British actor who recorded \"Unexpected item in bagging area.\"",
+  "source_url": "https://newstalk.com/moncrieff/seans-opening-story-unexpected-item-in-bagging-area-695747"
+ },
+ {
+  "name": "Izzy",
+  "kind": "Shop",
+  "year": "2022",
+  "place": "Tesco self-service tills",
+  "detail": "A customer who won a TikTok contest to voice the tills.",
+  "source_url": "https://heart.co.uk/lifestyle/tesco-new-self-checkout-voice"
+ },
+ {
+  "name": "Amanda Holden",
+  "kind": "Shop",
+  "year": "2019",
+  "place": "Marks & Spencer self-service tills",
+  "detail": "A judge on Britain's Got Talent who voiced the store's tills.",
+  "source_url": "https://www.pressreader.com/uk/the-scottish-mail-on-sunday/20190421/281616716769272"
+ },
+ {
+  "name": "Tanya Rich",
+  "kind": "Shop",
+  "year": "",
+  "place": "The lift in the BT Tower, London",
+  "detail": "A British voice actor who has also recorded on-hold messages for company telephone systems.",
+  "source_url": "https://bristolcreativeindustries.com/members/tanya-rich-limited/"
+ },
+ {
+  "name": "Vivien Searcy",
+  "kind": "Shop",
+  "year": "",
+  "place": "The lift at Magasin III museum",
+  "detail": "Recorded the lift announcements in English and Swedish.",
+  "source_url": "https://www.voices.com/blog/?p=21677"
+ },
+ {
+  "name": "Alison McKay",
+  "kind": "Railway",
+  "year": "2022 or earlier",
+  "place": "ScotRail stations",
+  "detail": "Credited as the voice of the station announcements that ScotRail released as audio in 2022.",
+  "source_url": "https://scotrail.datasette.io/"
+ },
+ {
+  "name": "Fletcher Mathers",
+  "kind": "Railway",
+  "year": "About 2005",
+  "place": "ScotRail trains",
+  "detail": "The on-train voice for 20 years. She said she learned of her replacement by an AI voice from a friend.",
+  "source_url": "https://www.inkl.com/news/scotrail-to-change-controversial-ai-voice-announcer-after-backlash"
+ },
+ {
+  "name": "Iona",
+  "kind": "Railway",
+  "year": "2025",
+  "place": "ScotRail trains",
+  "detail": "A ReadSpeaker synthetic voice. Gayanne Potter says it was built from recordings she made in 2021 without her consent to this use.",
+  "source_url": "https://www.railmagazine.com/news/2025/05/28/no-plans-for-scotrail-to-remove-ai-voice-used-on-trains-without-permission"
+ },
+ {
+  "name": "Vannessa Sloan",
+  "kind": "Railway",
+  "year": "2025",
+  "place": "ScotRail Class 380 trains",
+  "detail": "A ScotRail employee whose recordings, made over 18 sessions, became the synthetic voice that followed Iona.",
+  "source_url": "https://www.holyrood.com/news/view,scotrail-launches-new-ai-announcer"
+ },
+ {
+  "name": "Bev Standing",
+  "kind": "Assistant",
+  "year": "2018",
+  "place": "TikTok text-to-speech",
+  "detail": "A Canadian voice actor who sued in 2021, alleging the app used recordings she made for translation. The case was settled.",
+  "source_url": "https://amp.cbc.ca/lite/story/1.6024369"
+ },
+ {
+  "name": "Sky",
+  "kind": "Assistant",
+  "year": "2023",
+  "place": "ChatGPT",
+  "detail": "A voice by an unnamed actor, paused in May 2024 after Scarlett Johansson objected to the resemblance.",
+  "source_url": "https://openai.com/index/how-the-voices-for-chatgpt-were-chosen/"
+ },
+ {
+  "name": "The Voder",
+  "kind": "Phone",
+  "year": "1939",
+  "place": "New York World's Fair",
+  "detail": "Bell Labs' talking machine, played from a keyboard. Helen Harper was its best-known operator.",
+  "source_url": "https://www.smithsonianmag.com/smart-news/meet-pedro-voder-first-electronic-machine-talk-180963516/"
+ }
+]

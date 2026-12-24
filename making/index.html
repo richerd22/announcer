@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two thousand scraps of a sentence | The Announcer</title><meta name="description" content="Most recorded announcements were never spoken as whole sentences. Somebody read out thousands of fragments and a computer lines them up, which is why the voice sometimes lurches in the middle. Newer systems generate the speech instead. Neither helps much if the station echoes, and engineers have a n"><link rel="canonical" href="https://announcer.cold.fyi/making/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#4a0d2b"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Two thousand scraps of a sentence | The Announcer"><meta property="og:description" content="Most recorded announcements were never spoken as whole sentences. Somebody read out thousands of fragments and a computer lines them up, which is why the voice sometimes lurches in the middle. Newer systems generate the speech instead. Neither helps much if the station echoes, and engineers have a n"><meta property="og:url" content="https://announcer.cold.fyi/making/">
+<meta property="og:image" content="https://announcer.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/hammersmith-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('announcer-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Two thousand scraps of a sentence", "description": "Most recorded announcements were never spoken as whole sentences. Somebody read out thousands of fragments and a computer lines them up, which is why the voice sometimes lurches in the middle. Newer systems generate the speech instead. Neither helps much if the station echoes, and engineers have a n", "url": "https://announcer.cold.fyi/making/", "inLanguage": "en", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "image": "https://announcer.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Announcer: the voices that tell strangers what to do", "url": "https://announcer.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Announcer", "item": "https://announcer.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Two thousand scraps of a sentence", "item": "https://announcer.cold.fyi/making/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is concatenative speech?", "acceptedAnswer": {"@type": "Answer", "text": "Speech built by joining up recorded pieces, from whole phrases down to fragments of a single sound."}}, {"@type": "Question", "name": "What does STI mean for loudspeakers?", "acceptedAnswer": {"@type": "Answer", "text": "Speech transmission index, a score from 0 to 1. Around 0.5 is acceptable for announcements and below 0.42 is unsuitable."}}, {"@type": "Question", "name": "Can I listen to all the ScotRail announcements?", "acceptedAnswer": {"@type": "Answer", "text": "ScotRail released its station recordings in 2022, as 2,440 clips once split up, and 3,373 on-train files in 2023."}}]}</script><style>@font-face{font-family:'Hammersmith One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/hammersmith-one-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Doto';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/doto-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible Next';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible Next';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible Next';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format('woff2')}/* The Announcer: a railway platform. Plum enamel sign, a dot-matrix board that speaks, tactile paving, and a gap to cross before you start reading. */
+:root{color-scheme:light;--bg:#efece6;--paper:#fffdf8;--paper2:#ddd6cc;--ink:#25141c;--muted:#675560;--line:rgba(74,13,43,.2);--beam:#8a1246;--beam-ink:#fff;--red:#8a1246;--blue:#8a1246;--link:#7a0f3d;--glow:transparent;--case:#4a0d2b;--case2:#651439;--etch:#ecdfe4;
+  --f-display:"Hammersmith One","Gill Sans",sans-serif;--f-body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,sans-serif;--f-mono:"Atkinson Hyperlegible Next",Verdana,sans-serif;--f-led:"Doto",ui-monospace,Menlo,monospace;--measure:66ch}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#170b11;--paper:#26131c;--paper2:#371c29;--ink:#f4efe6;--muted:#bfa9b3;--line:rgba(244,239,230,.18);--beam:#ffae2b;--beam-ink:#25141c;--red:#ffae2b;--blue:#ffae2b;--link:#ffc46b;--glow:transparent;--case:#2f0a1c;--case2:#4a0d2b;--etch:#ecdfe4}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#170b11;--paper:#26131c;--paper2:#371c29;--ink:#f4efe6;--muted:#bfa9b3;--line:rgba(244,239,230,.18);--beam:#ffae2b;--beam-ink:#25141c;--red:#ffae2b;--blue:#ffae2b;--link:#ffc46b;--glow:transparent;--case:#2f0a1c;--case2:#4a0d2b;--etch:#ecdfe4}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1rem/1.64 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:700 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:700 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:700 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.3rem,8.4vw,7.2rem)/.94 var(--f-display);letter-spacing:-.015em;text-transform:none;margin:0 0 1.4rem;max-width:min-content}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:700 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:700 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:700 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:700 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.8rem/1.15 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.3rem/1.2 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:700 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.9rem,4.4vw,3.1rem)/1.08 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:700 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:700 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:700}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:700 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:700 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:700;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:700 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:700 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:700 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.5rem/1.2 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:700 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:700 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:700 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc th,.dc td{overflow-wrap:break-word}
+.dc td.nm{font:700 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:700 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:700 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:700 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+article th,article td{overflow-wrap:normal}
+
+
+/* the platform */
+.mast{border-bottom:0}
+.mast,.tracks,.mod,.foot{--beam:#ffae2b;--beam-ink:#25141c;--link:#ffc46b}
+.hero{padding:0;border:0;background:#4a0d2b;color:#f4efe6;--ink:#f4efe6;--muted:#e3cbd5;--beam:#ffae2b;--beam-ink:#25141c;overflow:hidden}
+.wall{padding:clamp(.8rem,1.2vw,1.1rem) max(16px,env(safe-area-inset-right,0px)) clamp(1.8rem,4vw,3.4rem) max(16px,env(safe-area-inset-left,0px));max-width:100rem;margin:0 auto}
+.kicker{margin:0;letter-spacing:0;text-transform:none;font-size:.95rem;color:#e3cbd5}
+.title{font:400 clamp(3.4rem,20vw,20.2rem)/.84 var(--f-display);letter-spacing:-.045em;color:#f4efe6;max-width:none;margin:.02em 0 0 -.012em;white-space:nowrap}
+.title span{display:block;font-size:.34em;letter-spacing:-.02em;line-height:.8;margin:0 0 .1em .12em}
+.board{position:relative;background:#120a0e;border-radius:.5rem;margin:clamp(1.8rem,2.4vw,2.2rem) 0 0;border:.4rem solid #2a0818}
+.rod{position:absolute;bottom:100%;width:.5rem;height:clamp(1.4rem,1.9vw,1.8rem);background:#2a0818;left:9%}.rod+.rod{left:auto;right:9%}
+.led{font:900 clamp(1.45rem,4.1vw,3.7rem)/1.16 var(--f-led);color:#ffae2b;padding:clamp(.9rem,2vw,1.6rem) clamp(.9rem,2.4vw,2rem);min-height:4.5em;letter-spacing:-.02em}
+.led b{font-weight:900}.led.busy b{color:#8c5a17}.led.busy b.said{color:#ffae2b}.led.busy b.now{color:#120a0e;background:#ffae2b;box-shadow:.12em 0 0 #ffae2b,-.12em 0 0 #ffae2b}
+.desk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.6rem;padding:.8rem;background:#2a0818}
+.desk label span{display:block;font:700 .85rem/1.3 var(--f-body);color:#e3cbd5;margin:0 0 .2rem}
+.desk select{width:100%;min-height:2.9rem;font:400 1rem/1.2 var(--f-body);color:#25141c;background:#f4efe6;border:0;border-radius:.3rem;padding:0 .5rem;text-overflow:ellipsis}
+.run{grid-column:1/-1;display:flex;gap:.6rem}
+.run button{min-height:3.2rem;border:0;border-radius:.3rem;cursor:pointer;touch-action:manipulation;font:400 1.25rem/1 var(--f-display);padding:0 1.4rem}
+#go{flex:1;background:#ffae2b;color:#25141c;font-size:1.5rem}#go.on{background:#f4efe6}#how{min-width:11rem;background:#651439;color:#f4efe6}
+.run button:focus-visible,.desk select:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.under{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.4rem 3rem;margin-top:2.2rem}
+.dek{font:400 clamp(1.2rem,1.9vw,1.55rem)/1.4 var(--f-body);max-width:39rem;margin:0}.cta{margin:0}
+.cta a{font:400 1.1rem/1 var(--f-display);letter-spacing:0;text-transform:none;border:2px solid #f4efe6;border-radius:.3rem;color:#f4efe6;padding:.95rem 1.15rem}.cta a.primary{background:#f4efe6;border-color:#f4efe6;color:#4a0d2b}
+.edge{height:calc(6.4rem + 1.35rem);background:radial-gradient(circle at 50% 42%,#e9dfd0 0 .3rem,#a99b88 .34rem .46rem,transparent .5rem) 0 0/1.6rem 1.6rem,#c9bdab;border-top:.35rem solid #6d1a40;border-bottom:1rem solid #fff}
+.gap{background:#0b0508;padding:1.6rem 16px}.gap .stats{max-width:97rem;margin:0 auto;color:#cdb9c1;font-size:.95rem}.gap .stats b{color:#ffae2b}
+@media (max-width:900px){.desk{grid-template-columns:repeat(2,minmax(0,1fr))}.led{min-height:6.1em}.edge{height:calc(3.2rem + 1.35rem)}}
+@media (max-width:760px){.title{margin-top:.24em}.kicker{font-size:.9rem}}
+@media (max-width:420px){.run button{padding:0 .9rem}#how{min-width:8.4rem}}
+/* inside */
+h1:not(.title){font:400 clamp(2.1rem,5vw,3.7rem)/1.02 var(--f-display);letter-spacing:-.03em}
+article h3,.col h2{font:400 clamp(1.4rem,2.8vw,1.8rem)/1.18 var(--f-display);letter-spacing:-.012em}
+.mod .kick,.k,.sl,.tracks li.part,.tracks .sl,.dc th,.chips button,.theme-btn,.mast,.path a,nav.pn a span,article th,.dc .st{letter-spacing:0;text-transform:none}
+.mod .kick,.k,.tracks .sl,.tracks li.part{font-size:.95rem;line-height:1.2}.chips button,.dc th,.dc .st,article th,nav.pn a span{font-size:.85rem}.theme-btn,.mast,.path a{font-size:.95rem}
+.lede p:first-of-type::first-letter{font:inherit;float:none;margin:0;color:inherit}.lede p:first-of-type{font-size:1.5rem;line-height:1.42}.cnt{font-size:.85rem}
+p.short{border:0;border-radius:.4rem;background:var(--case);color:#f4efe6;padding:1.1rem 1.3rem}
+.path{border:0;border-top:.5rem solid var(--case);border-radius:0 0 .4rem .4rem}
+.tracks .tn{font-size:.85rem}.tracks .td,.readmeta,.stats{font-size:.88rem}.tracks .td{color:#cdb0bd}.tracks li a.on{background:#ffae2b}
+.mod{border-top:0;--paper:#651439}.tools input{background:#2a0818}#quiz button{background:#2f0a1c}#quiz button.right{border-color:#ffae2b;background:#5a3b0a}#quiz button.wrong{background:#2a0818;border-color:#d995b2}
+.dc th,.dc .ex,.mod-head p,#quiz .why{color:#dcc3cd}.dc .ex{font-size:.85rem}.dc .st{color:#ffc46b}.dc .st.closed{color:#dcc3cd}.dc .st.unclear{color:#e9a9c4}
+.say{display:block;font:700 .9rem/1 var(--f-body);min-height:2.75rem;padding:0 .9rem;margin-top:.45rem;background:#ffae2b;color:#25141c;border:0;border-radius:.3rem;cursor:pointer}
+sup.fn{font-size:.66em}a.s{font-size:.85rem}.tl .d{font-size:.85rem}
+@media (max-width:640px){.dc{min-width:0;display:block}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dc tbody{display:block}.dc tr{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}.dc tr.hide{display:none}.dc td{display:block;border:0;padding:.15rem 0}.dc td.nm{min-width:0;padding-bottom:.3rem}.dc td:empty{display:none}.dc td[data-l]::before{content:attr(data-l) " ";font:700 .85rem/1.6 var(--f-body);color:#dcc3cd;margin-right:.45rem}}
+@media (pointer:coarse){.chips button,.theme-btn{min-height:2.75rem}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style></head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Announcer</a></span><button class="theme-btn" id="theme-btn" type="button">Day</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li class="part"><span>On the line</span></li><li><a href="/callers/"><span class="tn">01</span><span class="tt">A man with a megaphone</span><span class="td">6 min</span></a></li><li><a href="/clock/"><span class="tn">02</span><span class="tt">At the third stroke</span><span class="td">8 min</span></a></li><li><a href="/number/"><span class="tn">03</span><span class="tt">The number you have reached</span><span class="td">5 min</span></a></li><li class="part"><span>On the platform</span></li><li><a href="/gap/"><span class="tn">04</span><span class="tt">Three words for a curved platform</span><span class="td">5 min</span></a></li><li><a href="/trains/"><span class="tn">05</span><span class="tt">The people who say the train is late</span><span class="td">5 min</span></a></li><li><a href="/world/"><span class="tn">06</span><span class="tt">One voice for a whole country</span><span class="td">5 min</span></a></li><li class="part"><span>In the air, on the road</span></li><li><a href="/airport/"><span class="tn">07</span><span class="tt">The same few people in every airport</span><span class="td">5 min</span></a></li><li><a href="/cockpit/"><span class="tn">08</span><span class="tt">The voice that tells the pilot off</span><span class="td">5 min</span></a></li><li><a href="/satnav/"><span class="tn">09</span><span class="tt">Turn around when possible</span><span class="td">5 min</span></a></li><li class="part"><span>In the machine</span></li><li><a href="/assistant/"><span class="tn">10</span><span class="tt">The people inside the phone</span><span class="td">5 min</span></a></li><li><a href="/making/" aria-current=page class=on><span class="tn">11</span><span class="tt">Two thousand scraps of a sentence</span><span class="td">6 min</span></a></li><li><a href="/rights/"><span class="tn">12</span><span class="tt">Unexpected voice in the bagging area</span><span class="td">6 min</span></a></li><li><a href="/voices/"><span class="tn">DB</span><span class="tt">Who is the voice?</span><span class="td"></span></a></li><li><a href="/phrases/"><span class="tn">DB</span><span class="tt">Famous announcements</span><span class="td"></span></a></li><li><a href="/clocks/"><span class="tn">DB</span><span class="tt">Speaking clocks</span><span class="td"></span></a></li><li><a href="/timeline/"><span class="tn">DB</span><span class="tt">Timeline and quiz</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">11</span> · about 6 min · updated December 2026</p>
+<h1>Two thousand scraps of a sentence</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-are-automated-train-announcements-made">How are automated train announcements made?</a></li><li><a href="#why-do-automated-announcements-sound-unnatural">Why do automated announcements sound unnatural?</a></li><li><a href="#how-long-does-it-take-to-record-a-computer-voice">How long does it take to record a computer voice?</a></li><li><a href="#what-was-the-first-machine-to-talk">What was the first machine to talk?</a></li><li><a href="#how-does-text-to-speech-work">How does text-to-speech work?</a></li><li><a href="#why-can-t-i-understand-station-announcements">Why can't I understand station announcements?</a></li><li><a href="#do-buses-and-trains-have-to-announce-stops">Do buses and trains have to announce stops?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Most recorded announcements were never spoken as whole sentences. Somebody read out thousands of fragments and a computer lines them up, which is why the voice sometimes lurches in the middle. Newer systems generate the speech instead. Neither helps much if the station echoes, and engineers have a number for how badly it does.</p>
+<h3 id="how-are-automated-train-announcements-made">How are automated train announcements made?<a class="anchor" href="#how-are-automated-train-announcements-made" aria-label="Link to this">#</a></h3>
+<p>They are assembled from short recordings, played one after another. The best public look inside came in 2022, when ScotRail released a file more than two hours long holding its station announcements, after a freedom of information request.<sup class="fn"><a href="#src-253" data-n="253">253</a></sup> A programmer named Matt Eason split it into 2,440 clips and asked the internet to transcribe them. It took less than two hours.<sup class="fn"><a href="#src-254" data-n="254">254</a></sup></p>
+<p>A sentence such as an apology for a diversion is made of about four clips: the apology, the train, the verb and the place.<sup class="fn"><a href="#src-254" data-n="254">254</a></sup> Among the other pieces:<sup class="fn"><a href="#src-254" data-n="254">254</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>What was recorded</th>
+<th>How many</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Length of delay</td>
+<td>One to five minutes singly, then every five up to 55, plus strays for 7 and 12</td>
+</tr>
+<tr>
+<td>Platforms</td>
+<td>1 to 8, A to D, and zero</td>
+</tr>
+<tr>
+<td>Carriages</td>
+<td>One to 12</td>
+</tr>
+<tr>
+<td>Reasons</td>
+<td>Fog, staff shortages, vandalism, cattle on the railway, a coach becoming uncoupled</td>
+</tr>
+</tbody>
+</table>
+<p>There is also a clip asking passengers to ignore the following announcements.<sup class="fn"><a href="#src-254" data-n="254">254</a></sup> The station recordings are credited to Alison McKay.<sup class="fn"><a href="#src-92" data-n="92">92</a></sup> In November 2023 ScotRail put out its on-train set too,<sup class="fn"><a href="#src-255" data-n="255">255</a></sup> 3,373 files in all,<sup class="fn"><a href="#src-256" data-n="256">256</a></sup> voiced by Fletcher Mathers.<sup class="fn"><a href="#src-257" data-n="257">257</a></sup> What replaced her is <a href="/rights/">a longer argument</a>.</p>
+<h3 id="why-do-automated-announcements-sound-unnatural">Why do automated announcements sound unnatural?<a class="anchor" href="#why-do-automated-announcements-sound-unnatural" aria-label="Link to this">#</a></h3>
+<p>Because the tune of a sentence depends on what comes next, and the person recording a fragment can't know. The usual repair is to record things more than once. ScotRail's set has phrases such as "engineering work" in two versions, one rising and one falling, so that the same words can sit in the middle of a sentence or finish it. Numbers that start with "oh" get a third, flat version.<sup class="fn"><a href="#src-254" data-n="254">254</a></sup></p>
+<p>Even the smallest word needs care. "Platform 5 for the" was recorded with <em>the</em> as "thuh," and "platform 1 for the" exists with "thee."<sup class="fn"><a href="#src-258" data-n="258">258</a></sup></p>
+<p>The same trouble follows the software that works with smaller pieces. Apple's engineers explain that each speech sound is colored by its neighbors and by the rhythm of the phrase, so fragments taken from different sentences often don't fit together.<sup class="fn"><a href="#src-259" data-n="259">259</a></sup> The program looks for the pieces that come closest to what the sentence needs and also join well. A Stanford lecture calls these tests the target cost and the join cost.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup> When nothing in the library scores well on both, you hear the seam.</p>
+<h3 id="how-long-does-it-take-to-record-a-computer-voice">How long does it take to record a computer voice?<a class="anchor" href="#how-long-does-it-take-to-record-a-computer-voice" aria-label="Link to this">#</a></h3>
+<p>About a month of short days, in the best-documented case. Voices tire, so the work is rationed. These figures come from different kinds of job, and they aren't strictly comparable:</p>
+<table>
+<thead>
+<tr>
+<th>Voice</th>
+<th>Recording</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Susan Bennett, later used for Siri, 2005</td>
+<td>Four hours a day, five days a week, for a month<sup class="fn"><a href="#src-204" data-n="204">204</a></sup></td>
+</tr>
+<tr>
+<td>Karen Jacobsen, later used for Siri</td>
+<td>Almost 50 hours<sup class="fn"><a href="#src-204" data-n="204">204</a></sup></td>
+</tr>
+<tr>
+<td>A typical Siri voice, per Apple in 2017</td>
+<td>10 to 20 hours of speech<sup class="fn"><a href="#src-259" data-n="259">259</a></sup></td>
+</tr>
+<tr>
+<td>Bev Standing, 2018</td>
+<td>About 10,000 sentences<sup class="fn"><a href="#src-261" data-n="261">261</a></sup></td>
+</tr>
+<tr>
+<td>Vannessa Sloan, ScotRail, 2025</td>
+<td>18 studio sessions<sup class="fn"><a href="#src-262" data-n="262">262</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Apple's scripts ran from audiobooks and driving directions to jokes.<sup class="fn"><a href="#src-259" data-n="259">259</a></sup> The people <a href="/assistant/">behind the assistants</a> mostly remember the nonsense.</p>
+<h3 id="what-was-the-first-machine-to-talk">What was the first machine to talk?<a class="anchor" href="#what-was-the-first-machine-to-talk" aria-label="Link to this">#</a></h3>
+<p>The first to do it electronically was the Voder, built at Bell Labs by Homer Dudley and shown at the New York World's Fair in 1939.<sup class="fn"><a href="#src-263" data-n="263">263</a></sup> It had no recordings in it. An operator played it from a keyboard, something like an organ, shaping raw sound into words.<sup class="fn"><a href="#src-264" data-n="264">264</a></sup></p>
+<p>It was hard to play. A Stanford text puts the training at about a year before the machine could be relied on to make sense.<sup class="fn"><a href="#src-265" data-n="265">265</a></sup> Helen Harper, the best-known operator, taught the others and could make it speak French or imitate a cow.<sup class="fn"><a href="#src-264" data-n="264">264</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-263" data-n="263">263</a></sup> After a second fair in San Francisco later in 1939 it disappeared from view.<sup class="fn"><a href="#src-264" data-n="264">264</a></sup></p>
+<p>A computer at Bell Labs sang "Daisy Bell" in 1961. The details depend on who you read. One account credits John Kelly and Louis Gerstman with an IBM 704,<sup class="fn"><a href="#src-266" data-n="266">266</a></sup> and another credits Max Mathews and Gerstman with an IBM 7094.<sup class="fn"><a href="#src-267" data-n="267">267</a></sup></p>
+<h3 id="how-does-text-to-speech-work">How does text-to-speech work?<a class="anchor" href="#how-does-text-to-speech-work" aria-label="Link to this">#</a></h3>
+<p>Older systems cut up a real person's recordings and rearranged them. Newer ones learn from the recordings and then generate sound of their own. There have been roughly three stages:</p>
+<ul>
+<li><strong>Small pieces.</strong> The library is made of diphones, each running from the middle of one sound to the middle of the next, and sentences are stitched from those.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup></li>
+<li><strong>Many pieces.</strong> From about 1996, unit selection kept many hours of one actor, in tens of thousands of fragments, and picked the best fit for each sentence.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup></li>
+<li><strong>No pieces.</strong> In 2016 a system called WaveNet began generating the sound wave directly. By 2023 software could copy a voice from a few seconds of audio.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup></li>
+</ul>
+<p>The older method has a hard limit. Joining clips never creates any new audio, as a University of California, San Diego lecture points out.<sup class="fn"><a href="#src-269" data-n="269">269</a></sup> An operator with a new station has to bring the actor back, or do without. ScotRail gave that sort of flexibility as a reason for going synthetic: it can change an announcement at short notice.<sup class="fn"><a href="#src-262" data-n="262">262</a></sup></p>
+<h3 id="why-can-t-i-understand-station-announcements">Why can't I understand station announcements?<a class="anchor" href="#why-can-t-i-understand-station-announcements" aria-label="Link to this">#</a></h3>
+<p>Mostly because of echo and noise, which no announcer can fix. A London Underground engineer, John Edwards, noted in a conference paper that a cheap radio at home delivers clear speech from miles away, while the passenger on the platform often can't make out the announcement overhead.<sup class="fn"><a href="#src-270" data-n="270">270</a></sup></p>
+<p>Engineers score a room with the speech transmission index, which runs from 0 to 1. A 2017 American study of airport loudspeakers gives this scale:<sup class="fn"><a href="#src-271" data-n="271">271</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.66 to 0.75</td>
+<td>High intelligibility</td>
+</tr>
+<tr>
+<td>0.58 to 0.61</td>
+<td>High-quality public address</td>
+</tr>
+<tr>
+<td>0.46 to 0.53</td>
+<td>Acceptable for voice announcements</td>
+</tr>
+<tr>
+<td>0.42 to 0.45</td>
+<td>Difficult</td>
+</tr>
+<tr>
+<td>Below 0.42</td>
+<td>Not suitable</td>
+</tr>
+</tbody>
+</table>
+<p>Rules that came into British use in 2011 set a minimum of 0.45 for larger rail station installations. A loudspeaker manufacturer's manager was unimpressed by anything from 0.45 to 0.5.<sup class="fn"><a href="#src-272" data-n="272">272</a></sup></p>
+<p>The airport study found trouble once echoes last longer than a second. Daytime noise costs about 0.2 on the scale. The scores also assume a fluent listener with good hearing. Where such a person manages at 0.50, the group of non-native listeners needing most help would require 0.86, and somebody with a 30-decibel hearing loss about 0.71. Only about a quarter of the <a href="/airport/">airport</a> spaces tested reached even 0.60.<sup class="fn"><a href="#src-271" data-n="271">271</a></sup></p>
+<h3 id="do-buses-and-trains-have-to-announce-stops">Do buses and trains have to announce stops?<a class="anchor" href="#do-buses-and-trains-have-to-announce-stops" aria-label="Link to this">#</a></h3>
+<p>In the United States, yes. Under federal disability rules, fixed-route services must announce at least the transfer points, major intersections and main destinations, with enough in between to keep blind passengers oriented. A person or a recording will do, and any stop must be called on request by a passenger with a disability.<sup class="fn"><a href="#src-273" data-n="273">273</a></sup></p>
+<p>Vehicles longer than 22 feet on such routes need a public address system, for the driver or for recorded or digitized human speech.<sup class="fn"><a href="#src-274" data-n="274">274</a></sup> The official commentary foresaw the flaw. A loudspeaker does little good if the driver never uses it.<sup class="fn"><a href="#src-275" data-n="275">275</a></sup></p>
+<p>Drivers do forget, and one guide to the rules found it common for them to call out a stop only when they could spot a passenger who seemed to need it.<sup class="fn"><a href="#src-276" data-n="276">276</a></sup> Automation doesn't settle everything. Inspectors in 2007 found that the automated system at the Capital District Transportation Authority in New York State was missing some transfer points.<sup class="fn"><a href="#src-277" data-n="277">277</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What is concatenative speech?</dt><dd>Speech built by joining up recorded pieces, from whole phrases down to fragments of a single sound.</dd><dt>What does STI mean for loudspeakers?</dt><dd>Speech transmission index, a score from 0 to 1. Around 0.5 is acceptable for announcements and below 0.42 is unsuitable.</dd><dt>Can I listen to all the ScotRail announcements?</dt><dd>ScotRail released its station recordings in 2022, as 2,440 clips once split up, and 3,373 on-train files in 2023.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=announcer.cold.fyi%20-%20making">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/assistant/"><span>Previous</span>The people inside the phone</a><a class="nx" href="/rights/"><span>Next</span>Unexpected voice in the bagging area</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-92" value="92"><a href="https://scotrail.datasette.io/" rel="noopener" target="_blank">ScotRail announcements database, transcribed by volunteers</a></li><li id="src-204" value="204"><a href="https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397" rel="noopener" target="_blank">TechRadar: How the voices of Siri discovered they were inside your iPhone</a></li><li id="src-253" value="253"><a href="https://www.scottishdailyexpress.co.uk/news/weird-news/scotrail-releases-two-hours-train-27788150" rel="noopener" target="_blank">Scottish Daily Express: ScotRail releases two hours of train announcements (2022)</a></li><li id="src-254" value="254"><a href="https://londonreconnections.com/everything-i-learned-from-scotrails-automated-station-announcements/" rel="noopener" target="_blank">London Reconnections: Everything I learned from ScotRail&#x27;s automated station announcements (2023)</a></li><li id="src-255" value="255"><a href="https://railscot.co.uk/news/25/678" rel="noopener" target="_blank">RailScot: ScotRail makes on-train announcement files available (2023)</a></li><li id="src-256" value="256"><a href="https://scotrail.co.uk/about-scotrail/information-requests/scotrail-trains-limited-publication-scheme" rel="noopener" target="_blank">ScotRail: Limited publication scheme</a></li><li id="src-257" value="257"><a href="https://www.inkl.com/news/scotrail-to-change-controversial-ai-voice-announcer-after-backlash" rel="noopener" target="_blank">The National via inkl: ScotRail to change AI voice announcer after backlash (2025)</a></li><li id="src-258" value="258"><a href="https://gist.github.com/simonw/0a30d52feeb3ff60f7d8636b0bde296b" rel="noopener" target="_blank">Simon Willison: table of ScotRail announcement transcriptions</a></li><li id="src-259" value="259"><a href="https://machinelearning.apple.com/research/siri-voices" rel="noopener" target="_blank">Apple Machine Learning Research: Deep learning for Siri&#x27;s voice (2017)</a></li><li id="src-260" value="260"><a href="https://web.stanford.edu/class/cs224s/semesters/2024-spring/lecture-slides/224s.24.lec4.pdf" rel="noopener" target="_blank">Stanford University CS 224S: TTS waveform synthesis lecture (2024)</a></li><li id="src-261" value="261"><a href="https://www.inverse.com/input/culture/tiktok-is-being-sued-by-the-voice-of-its-viral-text-to-speech-feature" rel="noopener" target="_blank">Input: TikTok is being sued by the voice of its viral text-to-speech feature (2021)</a></li><li id="src-262" value="262"><a href="https://www.holyrood.com/news/view,scotrail-launches-new-ai-announcer" rel="noopener" target="_blank">Holyrood: ScotRail launches new AI announcer (2025)</a></li><li id="src-263" value="263"><a href="https://www.smithsonianmag.com/smart-news/meet-pedro-voder-first-electronic-machine-talk-180963516/" rel="noopener" target="_blank">Smithsonian Magazine: Meet Pedro the Voder</a></li><li id="src-264" value="264"><a href="https://www.atlasobscura.com/articles/the-voder-the-first-machine-to-create-human-speech" rel="noopener" target="_blank">Atlas Obscura: The Voder, the first machine to create human speech</a></li><li id="src-265" value="265"><a href="https://ccrma.stanford.edu/%7Ejos/sasp/Voder.html" rel="noopener" target="_blank">Julius O. Smith, Stanford CCRMA: Voder</a></li><li id="src-266" value="266"><a href="https://en.wikipedia.org/wiki/AI_voice" rel="noopener" target="_blank">Wikipedia: Speech synthesis</a></li><li id="src-267" value="267"><a href="https://scaruffi.com/singular/sin284.html" rel="noopener" target="_blank">Piero Scaruffi: A brief history of speech synthesis</a></li><li id="src-268" value="268"><a href="https://soniox.com/wiki/history-of-text-to-speech" rel="noopener" target="_blank">Soniox: A brief history of text-to-speech</a></li><li id="src-269" value="269"><a href="https://wstyler.ucsd.edu/talks/l168_24_legacytts.html" rel="noopener" target="_blank">Will Styler, UC San Diego: Legacy approaches to TTS (2024)</a></li><li id="src-270" value="270"><a href="https://www.ioa.org.uk/system/files/publications/JW%20EDWARDS%20OBTAINING%20INTELLIGIBLE%20PUBLIC%20ADDRESS%20AT%20STATIONS.pdf" rel="noopener" target="_blank">Institute of Acoustics: Obtaining intelligible public address at stations, by John W. Edwards</a></li><li id="src-271" value="271"><a href="https://nap.nationalacademies.org/read/24839/chapter/5" rel="noopener" target="_blank">National Academies: Improving Intelligibility of Airport Terminal Public Address Systems, chapter 3 (2017)</a></li><li id="src-272" value="272"><a href="https://www.installation-international.com/?p=111548" rel="noopener" target="_blank">Installation International: public address systems for transport</a></li><li id="src-273" value="273"><a href="https://www.transit.dot.gov/are-fixed-route-transit-providers-required-provide-audible-stop-announcements" rel="noopener" target="_blank">Federal Transit Administration: Are transit providers required to provide audible stop announcements?</a></li><li id="src-274" value="274"><a href="https://www.law.cornell.edu/cfr/text/49/38.35" rel="noopener" target="_blank">Cornell Legal Information Institute: 49 CFR 38.35, Public information system</a></li><li id="src-275" value="275"><a href="https://corada.com/documents/cfr-title-49/section-37-167" rel="noopener" target="_blank">Corada: Section 37.167, Other service requirements, with commentary</a></li><li id="src-276" value="276"><a href="https://dot.state.wy.us/files/live/sites/wydot/files/shared/Local_Government/ADA_Stop%20Announcement%20Guide.pdf" rel="noopener" target="_blank">Topic Guides on ADA Transportation: Stop announcements</a></li><li id="src-277" value="277"><a href="https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/cdta-ada-compliance-review-february-7-2007" rel="noopener" target="_blank">Federal Transit Administration: CDTA ADA compliance review (2007)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://animatronic.cold.fyi/">The Animatronic</a> <span>- who built the robots and why they stopped</span></li><li><a href="https://organ.cold.fyi/">The Organ</a> <span>- who plays the music at a ballgame</span></li><li><a href="https://ghostlight.cold.fyi/">The Ghost Light</a> <span>- why theaters are afraid of the dark</span></li><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li><li><a href="https://ringtone.cold.fyi/">The Ringtone</a> <span>- how phones learned to sing</span></li><li><a href="https://click.cold.fyi/">The Click</a> <span>- how music, film and shows keep time</span></li><li><a href="https://horn.cold.fyi/">The Horn</a> <span>- how horns work and what they mean</span></li><li><a href="https://mirrorball.cold.fyi/">The Mirror Ball</a> <span>- how mirror balls work</span></li><li><a href="https://banned.cold.fyi/">Banned in Boston</a> <span>- strange Massachusetts laws, checked</span></li><li><a href="https://laugh.cold.fyi/">The Laugh</a> <span>- how laugh tracks and audiences work</span></li><li><a href="https://countdown.cold.fyi/">The Countdown</a> <span>- why we count backward</span></li><li><a href="https://jingle.cold.fyi/">The Jingle</a> <span>- how radio jingles work</span></li><li><a href="https://truck.cold.fyi/">The Truck</a> <span>- how ice cream truck music works</span></li><li><a href="https://testcard.cold.fyi/">The Test Card</a> <span>- what TV showed when nothing was on</span></li><li><a href="https://chime.cold.fyi/">The Chime</a> <span>- how short sounds work</span></li><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any railway, airport, phone company, manufacturer or announcer named here. General information.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 318 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=announcer.cold.fyi">hello@thirdpolararch.com</a></p><span class="use-note">An independent research project. Sources are linked so you can check them. We get things wrong sometimes, so check anything important before you rely on it. <a href="/about/">About this site</a>.</span><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "Day" : "Night"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("announcer-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["vo", "#voices"], ["ph", "#phrases"], ["cl", "#clocks"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the announcer: the board builds one sentence from six scraps and the visitor's own device reads them */
+  var synth = window.speechSynthesis || null, run = 0, ac = null, busy = false, stopBoard = null;
+  function voice(lang) { if (!synth) return null; var v = synth.getVoices().filter(function (x) { return x.lang.replace("_", "-").toLowerCase().indexOf(lang) === 0; }); return v.filter(function (x) { return x.localService; })[0] || v[0] || null; }
+  function chime() {
+    var K = window.AudioContext || window.webkitAudioContext; if (!K) return 0; ac = ac || new K(); ac.resume();
+    [659.26, 523.25, 392].forEach(function (f, i) { [1, 2.01].forEach(function (h, k) { var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + .04 + i * .34; o.frequency.value = f * h; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(k ? .05 : .2, t + .01); g.gain.exponentialRampToValueAtTime(.0008, t + 1.3); o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 1.35); }); });
+    return 1350;
+  }
+  /* speaks one piece, then calls back; with no voice on the device, the wait is timed instead */
+  function say(text, opt, id, done) {
+    var fin = false, v = voice(opt.lang || "en"), t = 0, end = function () { if (fin) return; fin = true; clearTimeout(t); if (id === run) done(); };
+    t = setTimeout(end, v ? 1500 + text.length * 170 : 260 + text.length * 62);
+    if (!v) return;
+    var u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = opt.rate || 1; u.pitch = opt.pitch || 1; u.onend = u.onerror = end; say.keep = u; synth.speak(u);
+  }
+  function hush() { run++; if (synth) synth.cancel(); }
+  if (synth) synth.getVoices();
+
+  var led = $("led");
+  if (led) {
+    var sel = all(".desk select"), go = $("go"), how = $("how"), pieces = true;
+    var words = function () { return sel.map(function (s) { return s.value; }); };
+    var show = function () { var w = words(); all("b", led).forEach(function (b, i) { b.textContent = w[i]; b.className = ""; }); };
+    stopBoard = function () { hush(); busy = false; go.textContent = "Announce"; go.classList.remove("on"); led.classList.remove("busy"); show(); };
+    var start = function () {
+      hush(); show(); busy = true; go.textContent = "Stop"; go.classList.add("on"); led.classList.add("busy");
+      var id = run, b = all("b", led), w = words(), PITCH = [1, 1.22, .86, 1.12, .8, 1.05], RATE = [.98, .86, .82, 1.06, .84, 1];
+      setTimeout(function () {
+        if (id !== run) return;
+        if (!pieces) { b.forEach(function (x) { x.className = "said"; }); say(w.join(" ") + ".", {}, id, stopBoard); return; }
+        (function next(i) { if (i === w.length) { stopBoard(); return; } b.forEach(function (x, k) { x.className = k < i ? "said" : k === i ? "now" : ""; }); say(w[i] + (i % 2 ? "." : ","), { pitch: PITCH[i], rate: RATE[i] }, id, function () { setTimeout(function () { if (id === run) next(i + 1); }, 130); }); })(0);
+      }, chime());
+    };
+    sel.forEach(function (s) { s.addEventListener("change", function () { if (busy) stopBoard(); else show(); }); });
+    go.addEventListener("click", function () { if (busy) stopBoard(); else start(); });
+    how.addEventListener("click", function () { pieces = !pieces; how.textContent = pieces ? "In pieces" : "In one breath"; if (busy) stopBoard(); });
+    show();
+  }
+
+  /* hear a phrase: only where the device has a voice for that language */
+  var L = { "Au quatrième top": "fr", "Yatrigan kripya dhyan de": "hi", "Próxima estación": "es" }, cur = null;
+  function wire() {
+    all("#ph-list tr").forEach(function (tr) {
+      var n = tr.cells[0].firstChild.textContent, lang = L[n] || "en"; if (tr.querySelector(".say") || !voice(lang)) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "say"; b.textContent = "Say it"; b.setAttribute("aria-label", "Say it: " + n);
+      b.addEventListener("click", function () { var same = cur === b; hush(); if (cur) cur.textContent = "Say it"; cur = null; if (same) return; cur = b; b.textContent = "Stop"; say(n, { lang: lang, rate: .95 }, run, function () { b.textContent = "Say it"; if (cur === b) cur = null; }); });
+      tr.cells[0].appendChild(b);
+    });
+  }
+  if ($("ph-list") && synth) { wire(); if (synth.addEventListener) synth.addEventListener("voiceschanged", wire); }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) return; if (busy) stopBoard(); else hush(); if (cur) { cur.textContent = "Say it"; cur = null; } });
+
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

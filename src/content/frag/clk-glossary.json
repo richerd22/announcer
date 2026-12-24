@@ -1,0 +1,50 @@
+[
+ {
+  "term": "Train caller",
+  "definition": "A railway employee who called out departures and destinations in a station.",
+  "section": "callers",
+  "source_url": "https://oregonnews.uoregon.edu/lccn/sn00063697/1898-11-11/ed-1/seq-8.pdf"
+ },
+ {
+  "term": "Magnaphone",
+  "definition": "An early electric announcing device reported at Grand Central Terminal in 1913.",
+  "section": "callers",
+  "source_url": "https://paperspast.natlib.govt.nz/newspapers/TS19130426.2.17.5"
+ },
+ {
+  "term": "Speaking clock",
+  "definition": "A phone service that tells callers the exact time, by live or recorded voice.",
+  "section": "clock",
+  "source_url": "https://en.wikipedia.org/wiki/Speaking_clock"
+ },
+ {
+  "term": "TIM",
+  "definition": "The British speaking clock, named after the letters Londoners dialed.",
+  "section": "clock",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-the-search-for-the-new-voice-of-the-bt-speaking-clock-begins-1528460"
+ },
+ {
+  "term": "Audichron",
+  "definition": "An American company, and its machine, that gave the time by phone.",
+  "section": "number",
+  "source_url": "https://en.wikipedia.org/wiki/Audichron_Company"
+ },
+ {
+  "term": "Intercept message",
+  "definition": "The recording heard when a call can't go through, for example to a disconnected number.",
+  "section": "number",
+  "source_url": "https://en.wikipedia.org/wiki/Intercept_message"
+ },
+ {
+  "term": "Special information tones",
+  "definition": "Tones played before a recorded message so that machines and people know it is one.",
+  "section": "number",
+  "source_url": "https://en.wikipedia.org/wiki/Special_information_tone"
+ },
+ {
+  "term": "Interactive voice response",
+  "definition": "A phone system that lets callers use a computer by pressing keys or speaking.",
+  "section": "number",
+  "source_url": "https://en.wikipedia.org/wiki/IBM_7770"
+ }
+]

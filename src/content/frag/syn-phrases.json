@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Unexpected item in bagging area",
+  "kind": "Shop",
+  "year": "2014 or earlier",
+  "place": "Self-service tills in Britain and Ireland",
+  "detail": "Recorded by Helena Breck. Tesco dropped it in Britain in 2015.",
+  "source_url": "https://uk.finance.yahoo.com/news/tesco-bins-unexpected-item-bagging-115704011.html"
+ },
+ {
+  "name": "Attention! New voice in bagging area",
+  "kind": "Shop",
+  "year": "2022",
+  "place": "Tesco, United Kingdom",
+  "detail": "The line used to introduce Izzy, winner of the contest to voice the tills.",
+  "source_url": "https://heart.co.uk/lifestyle/tesco-new-self-checkout-voice"
+ },
+ {
+  "name": "I'd blush if I could",
+  "kind": "Assistant",
+  "year": "2019 or earlier",
+  "place": "Siri",
+  "detail": "Siri's old reply to a sexual insult, and the title of UNESCO's 2019 report on gender and assistants.",
+  "source_url": "https://www.dezeen.com/2019/05/24/united-nations-voice-assistants-gender-biases-siri-alexa/"
+ },
+ {
+  "name": "I don't know how to respond to that",
+  "kind": "Assistant",
+  "year": "2019 or earlier",
+  "place": "Siri",
+  "detail": "The reply that replaced the blushing one.",
+  "source_url": "https://9to5mac.com/2019/05/22/female-by-default/?extended-comments=1"
+ },
+ {
+  "name": "Please ignore the following announcements",
+  "kind": "Railway",
+  "year": "2022",
+  "place": "ScotRail stations",
+  "detail": "One of 2,440 clips in the station recordings ScotRail released in 2022.",
+  "source_url": "https://londonreconnections.com/everything-i-learned-from-scotrails-automated-station-announcements/"
+ },
+ {
+  "name": "Cattle on the railway",
+  "kind": "Railway",
+  "year": "2022",
+  "place": "ScotRail stations",
+  "detail": "One of the recorded reasons for a delay.",
+  "source_url": "https://londonreconnections.com/everything-i-learned-from-scotrails-automated-station-announcements/"
+ },
+ {
+  "name": "Hey Google, talk like Issa",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Google Assistant, United States",
+  "detail": "The command that switched on Issa Rae's voice for a limited time.",
+  "source_url": "https://blog.google/products-and-platforms/products/assistant/hey-google-talk-issa/"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1957",
+  "label": "\"Mind the gap\" is already in use",
+  "detail": "A London Transport employee is reported using the phrase, more than ten years before the recording.",
+  "source_url": "https://londonist.com/london/transport/when-did-mind-the-gap-first-become-a-tube-thing",
+  "era": "Live voices"
+ },
+ {
+  "date": "1969",
+  "label": "A sound engineer records the warning",
+  "detail": "Peter Lodge's voice goes on the London Underground after an actor asks for royalties. Some accounts say 1968.",
+  "source_url": "https://ltmuseum.co.uk/blog/mind-gap-story-embankment-stations-announcement",
+  "era": "Recorded"
+ },
+ {
+  "date": "1972",
+  "label": "Moscow automates its announcements",
+  "detail": "Voices recorded on magnetic tape start to replace staff on the trains.",
+  "source_url": "https://vm.ru/moscow/725991-golos-zovushij-domoj",
+  "era": "Recorded"
+ },
+ {
+  "date": "1979",
+  "label": "Austria gets Chris Lohner",
+  "detail": "The television presenter becomes the voice of the railway, ÖBB.",
+  "source_url": "https://wien.orf.at/news/stories/2923475/",
+  "era": "Recorded"
+ },
+ {
+  "date": "1981",
+  "label": "France auditions a voice",
+  "detail": "The SNCF chooses Simone Hérault, a radio presenter.",
+  "source_url": "https://www.connexionfrance.com/article/French-news/Meet-woman-behind-voice-of-French-train-announcements-for-40-years",
+  "era": "Recorded"
+ },
+ {
+  "date": "1982",
+  "label": "Mumbai hires an announcer",
+  "detail": "Sarla Chaudhary is chosen from hundreds of candidates for the Central Railway.",
+  "source_url": "https://thebetterindia.com/133145/meet-sarla-chaudhary-the-woman-who-has-been-making-all-the-local-mumbai-train-announcements",
+  "era": "Live voices"
+ },
+ {
+  "date": "1986-05",
+  "label": "Madrid splits a sentence",
+  "detail": "Javier Dotú and María Jesús Álvarez begin announcing stations on Line 3.",
+  "source_url": "https://inspain.news/?p=45461",
+  "era": "Recorded"
+ },
+ {
+  "date": "1994",
+  "label": "Hong Kong drivers are relieved",
+  "detail": "The MTR introduces Cheri Chan's recordings after complaints about unclear drivers.",
+  "source_url": "https://amp.scmp.com/news/hong-kong/article/1731267/mind-gap-meet-woman-behind-those-mtr-announcements",
+  "era": "Recorded"
+ },
+ {
+  "date": "2000",
+  "label": "Chicago trains start talking",
+  "detail": "Lee Crooks, hired in 1998, is heard on the L.",
+  "source_url": "https://blockclubchicago.org/2023/09/22/the-voice-of-the-cta-hits-25-year-milestone-of-telling-us-where-we-are/",
+  "era": "Digital"
+ },
+ {
+  "date": "2005",
+  "label": "A tribunal rules for a blind rider",
+  "detail": "Toronto's transit commission is ordered to announce subway stops after a complaint by David Lepofsky.",
+  "source_url": "https://www3.ohrc.on.ca/en/news-center/ontario-transit-services-expected-announce-all-transit-stops",
+  "era": "Digital"
+ },
+ {
+  "date": "2006-02-01",
+  "label": "Washington picks a winner",
+  "detail": "Randi Miller wins the unpaid \"Doors Closing Voice 2006\" contest.",
+  "source_url": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/021606_RptbyGeneralManagerBoardDigest.pdf",
+  "era": "Digital"
+ },
+ {
+  "date": "2013-03",
+  "label": "Oswald Laurence returns",
+  "detail": "London restores his recording at Embankment station.",
+  "source_url": "https://itv.com/news/london/update/2013-03-08/mind-the-gap-voice-to-be-restored",
+  "era": "Digital"
+ },
+ {
+  "date": "2015",
+  "label": "Austria reverses course",
+  "detail": "ÖBB drops its neutral computer voice and brings back Chris Lohner in synthetic form.",
+  "source_url": "https://wien.orf.at/news/stories/2923475/",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2020",
+  "label": "A synthetic voice for German stations",
+  "detail": "The first stations use announcements generated from Heiko Grauel's recordings.",
+  "source_url": "https://www.deutschebahn.com/resource/blob/6854248/25821f261458bb031bcd4f3944bdb080/Themendienst-Neue-Reisendeninformation-data.pdf",
+  "era": "Synthetic"
+ }
+]

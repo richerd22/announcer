@@ -1,0 +1,71 @@
+{
+ "title": "The Announcer: whose voice is that at the station, the airport and in your phone?",
+ "description": "An independent, cited guide to the voices that tell strangers what to do: Mind the gap, the speaking clock, train and airport announcers, cockpit warnings, sat navs, Siri and the software replacing them.",
+ "paths": [
+  {
+   "who": "Waiting for a train",
+   "title": "The platform",
+   "blurb": "Three words, a widow, and why the train is sorry.",
+   "slugs": [
+    "gap",
+    "trains",
+    "world"
+   ]
+  },
+  {
+   "who": "Works in audio",
+   "title": "The craft",
+   "blurb": "Two thousand scraps, how they join, and who gets paid.",
+   "slugs": [
+    "making",
+    "rights",
+    "assistant"
+   ]
+  },
+  {
+   "who": "Flies a lot",
+   "title": "The gate",
+   "blurb": "The white zone, the quiet airports and the voice that yells at pilots.",
+   "slugs": [
+    "airport",
+    "cockpit"
+   ]
+  },
+  {
+   "who": "Remembers landlines",
+   "title": "The line",
+   "blurb": "The exact time, the wrong number and the man with a megaphone.",
+   "slugs": [
+    "clock",
+    "number",
+    "callers"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who said Mind the gap on the London Underground?",
+   "a": "The first recording, from 1968 or 1969, was by the sound engineer Peter Lodge. Oswald Laurence's version still plays on the northbound Northern line platform at Embankment."
+  },
+  {
+   "q": "Who is the voice of airport announcements?",
+   "a": "In many airports it is Carolyn Hopkins or Jack Fox, who recorded for Innovative Electronic Designs of Louisville, Kentucky."
+  },
+  {
+   "q": "What was the first speaking clock?",
+   "a": "The one at the Paris Observatory, which opened on February 14, 1933. It closed on July 1, 2022."
+  },
+  {
+   "q": "Who says Stand clear of the closing doors, please?",
+   "a": "Charlie Pellett, a radio news anchor at Bloomberg."
+  },
+  {
+   "q": "Who was the original voice of Siri?",
+   "a": "Susan Bennett in the United States, Jon Briggs in Britain and Karen Jacobsen in Australia. All three had recorded for another company."
+  },
+  {
+   "q": "How are train announcements made?",
+   "a": "Most are assembled from short recordings played one after another. ScotRail's station set, released in 2022, came to 2,440 clips."
+  }
+ ]
+}

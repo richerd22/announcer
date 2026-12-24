@@ -1,0 +1,274 @@
+[
+ {
+  "name": "Au quatrième top",
+  "kind": "Clock",
+  "year": "1933",
+  "place": "France",
+  "detail": "At the fourth beep. The French speaking clock's cue, used until the service closed in 2022.",
+  "source_url": "https://saf-astronomie.fr/quelle-heure-est-il/"
+ },
+ {
+  "name": "All aboard Milwaukee Road, ten forty-five, The Olympian",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Opening of the call that won Jack Barrowcliffe the U.S. train-calling championship.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "At the third stroke",
+  "kind": "Clock",
+  "year": "1936",
+  "place": "United Kingdom",
+  "detail": "The UK speaking clock's cue for the pips. Australia's clock used it too.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Mind the gap",
+  "kind": "Railway",
+  "year": "1968 or 1969",
+  "place": "London Underground",
+  "detail": "The recorded version dates from the end of the 1960s. Staff were already saying it in 1957.",
+  "source_url": "https://londonist.com/london/transport/when-did-mind-the-gap-first-become-a-tube-thing"
+ },
+ {
+  "name": "Pull up",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "The ground proximity warning system's instruction to climb at once.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "Terrain, terrain",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said as an aircraft gets too close to the ground.",
+  "source_url": "https://www.aviationtoday.com/2006/04/01/terrain-avoidance-technology-what-lies-ahead/"
+ },
+ {
+  "name": "Too low, gear",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said when an aircraft is near the ground without its landing gear down.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "Don't sink",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said when an aircraft loses height just after take-off.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "The number you have reached",
+  "kind": "Phone",
+  "year": "By 1974",
+  "place": "United States",
+  "detail": "Stock opening of a disconnected-number message, assembled from recorded pieces in the Bell System's intercept equipment.",
+  "source_url": "https://elmercat.org/?p=2291"
+ },
+ {
+  "name": "The white zone is for immediate loading and unloading of passengers only",
+  "kind": "Airport",
+  "year": "1980",
+  "place": "Los Angeles International Airport",
+  "detail": "A real curbside announcement, sent up in the opening scene of Airplane!",
+  "source_url": "https://community.southwest.com/t5/Blog/Flashback-Fridays-California-Girls-Meet-quot-Airplane-quot-at/m-p/39589"
+ },
+ {
+  "name": "Yatrigan kripya dhyan de",
+  "kind": "Railway",
+  "year": "1980s",
+  "place": "Indian railway stations",
+  "detail": "Hindi for passengers, please pay attention. Associated with Sarla Chaudhary.",
+  "source_url": "https://dnaindia.com/india/report-meet-sarla-chaudhary-the-voice-behind-yatrigan-kripya-dhyan-de-announcement-on-railway-stations-3014997"
+ },
+ {
+  "name": "We have a small problem. All four engines have stopped",
+  "kind": "Cockpit",
+  "year": "1982",
+  "place": "British Airways flight 009",
+  "detail": "Captain Eric Moody to his passengers. Another published version has the engines failing.",
+  "source_url": "https://www.airlineratings.com/articles/miracle-escape"
+ },
+ {
+  "name": "Próxima estación",
+  "kind": "Railway",
+  "year": "1986",
+  "place": "Madrid Metro",
+  "detail": "Two announcers share the line. Manu Chao used it on a 2001 album, was sued and later apologized.",
+  "source_url": "https://inspain.news/?p=45461"
+ },
+ {
+  "name": "Bingo, bingo",
+  "kind": "Cockpit",
+  "year": "About 1996",
+  "place": "F/A-18 Hornet",
+  "detail": "A fuel call, in Leslie Shook's voice. She explains it as half the fuel gone.",
+  "source_url": "https://www.npr.org/transcripts/471077856"
+ },
+ {
+  "name": "Doors closing",
+  "kind": "Railway",
+  "year": "about 1996",
+  "place": "Washington Metro",
+  "detail": "Subject of a 2006 contest that drew 1,259 entries.",
+  "source_url": "https://www.wmata.com/about/board/meetings/board-pdfs/upload/021606_RptbyGeneralManagerBoardDigest.pdf"
+ },
+ {
+  "name": "This is State and Lake",
+  "kind": "Railway",
+  "year": "2000",
+  "place": "Chicago L",
+  "detail": "The stop Lee Crooks says fans most often ask him to recite.",
+  "source_url": "https://www.nbcchicago.com/news/local/voice-of-cta-reveals-how-he-got-the-job-and-the-one-stop-fans-ask-him-to-recite/3750941/?amp=1"
+ },
+ {
+  "name": "Stand clear of the closing doors, please",
+  "kind": "Railway",
+  "year": "by 2002",
+  "place": "New York City Subway",
+  "detail": "Said by Charlie Pellett. He says the recording in use is his first take.",
+  "source_url": "https://20k.org/episodes/mindthegap"
+ },
+ {
+  "name": "Our menu options have changed",
+  "kind": "Phone",
+  "year": "By 2007",
+  "place": "Phone menus",
+  "detail": "Opening warning on so many company phone lines that a 2007 column was already mocking it.",
+  "source_url": "https://arthurmag.com/2007/09/09/better-living-through-technology-foibles-no-43/"
+ },
+ {
+  "name": "Please stand away from the platform edge",
+  "kind": "Railway",
+  "year": "by 2012",
+  "place": "New York City Subway",
+  "detail": "Said by Bernie Wagenblast to warn of approaching trains.",
+  "source_url": "https://bronx.news12.com/the-voice-of-the-subway-meet-bernie-wagenblast-the-person-behind-the-mtas-most-familiar-announcement"
+ },
+ {
+  "name": "Unexpected item in bagging area",
+  "kind": "Shop",
+  "year": "2014 or earlier",
+  "place": "Self-service tills in Britain and Ireland",
+  "detail": "Recorded by Helena Breck. Tesco dropped it in Britain in 2015.",
+  "source_url": "https://uk.finance.yahoo.com/news/tesco-bins-unexpected-item-bagging-115704011.html"
+ },
+ {
+  "name": "See it. Say it. Sorted.",
+  "kind": "Railway",
+  "year": "2016",
+  "place": "British trains and stations",
+  "detail": "Security slogan launched on November 1, 2016, asking passengers to text the police.",
+  "source_url": "https://www.gov.uk/government/news/new-national-rail-security-campaign-starts-today-see-it-say-it-sorted"
+ },
+ {
+  "name": "We're sorry to announce",
+  "kind": "Railway",
+  "year": "in use by 2018",
+  "place": "British stations",
+  "detail": "One count found 33 automated apologies in 30 minutes at Manchester Victoria.",
+  "source_url": "https://www.transportfocus.org.uk/blog/were-sorry-to-announce/"
+ },
+ {
+  "name": "I'd blush if I could",
+  "kind": "Assistant",
+  "year": "2019 or earlier",
+  "place": "Siri",
+  "detail": "Siri's old reply to a sexual insult, and the title of UNESCO's 2019 report on gender and assistants.",
+  "source_url": "https://www.dezeen.com/2019/05/24/united-nations-voice-assistants-gender-biases-siri-alexa/"
+ },
+ {
+  "name": "I don't know how to respond to that",
+  "kind": "Assistant",
+  "year": "2019 or earlier",
+  "place": "Siri",
+  "detail": "The reply that replaced the blushing one.",
+  "source_url": "https://9to5mac.com/2019/05/22/female-by-default/?extended-comments=1"
+ },
+ {
+  "name": "Hey Google, talk like Issa",
+  "kind": "Assistant",
+  "year": "2019",
+  "place": "Google Assistant, United States",
+  "detail": "The command that switched on Issa Rae's voice for a limited time.",
+  "source_url": "https://blog.google/products-and-platforms/products/assistant/hey-google-talk-issa/"
+ },
+ {
+  "name": "Attention! New voice in bagging area",
+  "kind": "Shop",
+  "year": "2022",
+  "place": "Tesco, United Kingdom",
+  "detail": "The line used to introduce Izzy, winner of the contest to voice the tills.",
+  "source_url": "https://heart.co.uk/lifestyle/tesco-new-self-checkout-voice"
+ },
+ {
+  "name": "Please ignore the following announcements",
+  "kind": "Railway",
+  "year": "2022",
+  "place": "ScotRail stations",
+  "detail": "One of 2,440 clips in the station recordings ScotRail released in 2022.",
+  "source_url": "https://londonreconnections.com/everything-i-learned-from-scotrails-automated-station-announcements/"
+ },
+ {
+  "name": "Cattle on the railway",
+  "kind": "Railway",
+  "year": "2022",
+  "place": "ScotRail stations",
+  "detail": "One of the recorded reasons for a delay.",
+  "source_url": "https://londonreconnections.com/everything-i-learned-from-scotrails-automated-station-announcements/"
+ },
+ {
+  "name": "May I have your attention, please",
+  "kind": "Airport",
+  "year": "",
+  "place": "Airports with Carolyn Hopkins's voice",
+  "detail": "Hopkins told public radio that the introduction is always very important.",
+  "source_url": "https://wnyc.org/story/meet-the-voice-of-hundreds-of-airports-subways-and-theme-parks/"
+ },
+ {
+  "name": "Please stand to the right",
+  "kind": "Airport",
+  "year": "",
+  "place": "Louisville airport's moving walkway",
+  "detail": "Jack Fox's reminder to leave the left side for people who are walking.",
+  "source_url": "https://archive.louisville.com/print/111645"
+ },
+ {
+  "name": "Turn around when possible",
+  "kind": "Sat nav",
+  "year": "",
+  "place": "TomTom",
+  "detail": "One of the lines Billy Connolly recorded for the company.",
+  "source_url": "https://www.siliconrepublic.com/gear/let-billy-connolly-navigate-you-on-the-tomtom"
+ },
+ {
+  "name": "Oyez, oyez, oyez",
+  "kind": "Street",
+  "year": "Medieval",
+  "place": "England",
+  "detail": "Town criers' call for attention, from the Anglo-Norman for hear ye. The ancestor of the station announcement.",
+  "source_url": "https://www.countrylife.co.uk/country-life/curious-questions-town-criers-shout-oyez-oyez-oyez-203254"
+ },
+ {
+  "name": "This is a recording",
+  "kind": "Phone",
+  "year": "",
+  "place": "United States",
+  "detail": "Closing line of some disconnected-number messages, including one used by Bell of Pennsylvania.",
+  "source_url": "https://en.wikipedia.org/wiki/Intercept_message"
+ },
+ {
+  "name": "Please stand back from the doors",
+  "kind": "Railway",
+  "year": "",
+  "place": "MTR, Hong Kong",
+  "detail": "The door warning, also given in Cantonese and Mandarin.",
+  "source_url": "https://www.nextstophongkong.com/sounds-from-hong-kong-mtr-as-cellphone-ringtone"
+ }
+]

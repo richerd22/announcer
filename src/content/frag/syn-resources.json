@@ -1,0 +1,22 @@
+[
+ {
+  "title": "ScotRail announcements database",
+  "url": "https://scotrail.datasette.io/",
+  "why": "Search the station clips and see how a sentence is broken up."
+ },
+ {
+  "title": "Apple: Deep learning for Siri's voice",
+  "url": "https://machinelearning.apple.com/research/siri-voices",
+  "why": "Apple's engineers explain how they record a voice and cut it up."
+ },
+ {
+  "title": "Atlas Obscura: The Voder",
+  "url": "https://www.atlasobscura.com/articles/the-voder-the-first-machine-to-create-human-speech",
+  "why": "The story of the talking machine and Helen Harper, its best operator."
+ },
+ {
+  "title": "Skadden: AI voice cloning in New York",
+  "url": "https://www.skadden.com/-/media/files/publications/2025/07/new_york_court_tackles_the_legality_of_ai_voice_cloning.pdf",
+  "why": "A plain summary of what the Lovo ruling did and did not decide."
+ }
+]

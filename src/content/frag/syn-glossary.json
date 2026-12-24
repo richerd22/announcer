@@ -1,0 +1,50 @@
+[
+ {
+  "term": "Concatenation",
+  "definition": "Building speech by playing recorded pieces one after another.",
+  "section": "making",
+  "source_url": "https://wstyler.ucsd.edu/talks/l168_24_legacytts.html"
+ },
+ {
+  "term": "Diphone",
+  "definition": "The stretch from the middle of one speech sound to the middle of the next, used as a building block.",
+  "section": "making",
+  "source_url": "https://soniox.com/wiki/history-of-text-to-speech"
+ },
+ {
+  "term": "Unit selection",
+  "definition": "A method that searches a large library of one speaker's recordings for the pieces that best fit each new sentence.",
+  "section": "making",
+  "source_url": "https://machinelearning.apple.com/research/siri-voices"
+ },
+ {
+  "term": "Prosody",
+  "definition": "The stress and intonation of speech, the part machines find hardest to get right.",
+  "section": "making",
+  "source_url": "https://thenextweb.com/apple/2017/08/24/apple-fixes-siris-robotic-voice-with-deep-learning-hear-the-difference/"
+ },
+ {
+  "term": "Speech transmission index",
+  "definition": "A score from 0 to 1 for how well speech survives a loudspeaker, a room and its noise.",
+  "section": "making",
+  "source_url": "https://nap.nationalacademies.org/read/24839/chapter/5"
+ },
+ {
+  "term": "Default voice",
+  "definition": "The voice a device uses unless somebody changes it.",
+  "section": "assistant",
+  "source_url": "https://techcrunch.com/2021/03/31/apple-adds-two-siri-voices/"
+ },
+ {
+  "term": "Digital replica",
+  "definition": "A computer-made copy of a real performer's voice or likeness.",
+  "section": "rights",
+  "source_url": "https://www.resultsense.com/news/2026-11-17-equity-pact-ai-digital-replica-protections"
+ },
+ {
+  "term": "Right of publicity",
+  "definition": "A legal right to stop others using your name, picture or voice commercially without permission.",
+  "section": "rights",
+  "source_url": "https://www.loeb.com/en/insights/publications/2025/07/lehrman-v-lovo-inc"
+ }
+]

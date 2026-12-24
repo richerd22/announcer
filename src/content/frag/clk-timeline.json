@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1909",
+  "label": "Winnipeg tries a phonograph",
+  "detail": "The Canadian Pacific replaces its station announcer with records. Grand Central in New York had already tried automatic announcers and given up.",
+  "source_url": "https://phonozoic.net/primtexts/n0081.htm",
+  "era": "Recorded"
+ },
+ {
+  "date": "1913",
+  "label": "Grand Central's walls talk",
+  "detail": "One live announcer reaches 36 megaphone transmitters hidden around the new terminal.",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/MH19130612.2.28",
+  "era": "Live voices"
+ },
+ {
+  "date": "1933-02-14",
+  "label": "The Paris speaking clock opens",
+  "detail": "More than 140,000 calls arrive on the first day. About 20,000 get through.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf",
+  "era": "Recorded"
+ },
+ {
+  "date": "1934",
+  "label": "Time by ginger ale",
+  "detail": "John Franklin of Atlanta sets up a sponsored number that gives callers the time.",
+  "source_url": "https://kqed.org/news/11853891",
+  "era": "Recorded"
+ },
+ {
+  "date": "1935-06",
+  "label": "A train-calling championship",
+  "detail": "Six callers compete on a flat car in Chicago's Loop. Jack Barrowcliffe wins.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers",
+  "era": "Live voices"
+ },
+ {
+  "date": "1936-07-24",
+  "label": "Britain's speaking clock starts",
+  "detail": "Jane Cain, a London telephonist, is the first voice.",
+  "source_url": "https://telephonesuk.org.uk/speaking-clock/",
+  "era": "Recorded"
+ },
+ {
+  "date": "1939-04-08",
+  "label": "New York dials the weather",
+  "detail": "An automatic forecast line takes 38,310 calls on its first day.",
+  "source_url": "https://corpora.tika.apache.org/base/docs/govdocs1/395/395905.html",
+  "era": "Recorded"
+ },
+ {
+  "date": "1953",
+  "label": "Australia's clock gets a voice",
+  "detail": "Gordon Gow is paid £100 to record the time for a machine nicknamed George.",
+  "source_url": "https://www.australiangeographic.com.au/?p=120874",
+  "era": "Recorded"
+ },
+ {
+  "date": "1964-01",
+  "label": "A mainframe answers the phone",
+  "detail": "IBM introduces the 7770 Audio Response Unit, which replies to touch-tone inquiries by voice.",
+  "source_url": "https://en.wikipedia.org/wiki/IBM_7770",
+  "era": "Digital"
+ },
+ {
+  "date": "1991",
+  "label": "The French clock goes digital",
+  "detail": "The new version stores speech sounds in computer memory. The actress Sylvie Behr shares the job with an unnamed male actor.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf",
+  "era": "Digital"
+ },
+ {
+  "date": "2019-09-30",
+  "label": "Australia's talking clock stops",
+  "detail": "Telstra says it doesn't work with its new network. It was still getting nearly two million calls a year.",
+  "source_url": "https://www.australiangeographic.com.au/?p=120874",
+  "era": "Digital"
+ },
+ {
+  "date": "2022-07-01",
+  "label": "The Paris clock hangs up",
+  "detail": "The 3699 service closes after 89 years.",
+  "source_url": "https://observatoiredeparis.psl.eu/l-historique-horloge-parlante.html",
+  "era": "Digital"
+ }
+]

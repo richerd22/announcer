@@ -1,0 +1,86 @@
+[
+ {
+  "q": "Why did a sound engineer end up saying Mind the gap?",
+  "options": [
+   "He lost a bet",
+   "The actor wanted royalties",
+   "He ran the station",
+   "He won a contest"
+  ],
+  "answer": 1,
+  "why": "Accounts differ on the order of events, but they agree about the money.",
+  "section": "gap"
+ },
+ {
+  "q": "Why did Paris invent the speaking clock?",
+  "options": [
+   "For the Olympics",
+   "To sell telephones",
+   "Callers were jamming the observatory's line",
+   "To synchronize trains"
+  ],
+  "answer": 2,
+  "why": "There was one telephone line, and nobody could get through.",
+  "section": "clock"
+ },
+ {
+  "q": "On Moscow's lines through the city, what does a man's voice tell you?",
+  "options": [
+   "The doors are closing",
+   "The train is heading for the center",
+   "It is the last train",
+   "It is after 6 PM"
+  ],
+  "answer": 1,
+  "why": "A woman's voice means the train is heading out.",
+  "section": "world"
+ },
+ {
+  "q": "How many apologies did one count find in 30 minutes at Manchester Victoria?",
+  "options": [
+   "3",
+   "12",
+   "33",
+   "112"
+  ],
+  "answer": 2,
+  "why": "All of them were automated.",
+  "section": "trains"
+ },
+ {
+  "q": "Who are the squabbling announcers in Airplane!?",
+  "options": [
+   "Two of the writers",
+   "The couple who recorded the real ones",
+   "Radio comedians",
+   "Nobody knows"
+  ],
+  "answer": 1,
+  "why": "The filmmakers auditioned actors first and none sounded right.",
+  "section": "airport"
+ },
+ {
+  "q": "Which word did Karen Jacobsen say 168 times?",
+  "options": [
+   "Recalculating",
+   "Left",
+   "Approximately",
+   "Roundabout"
+  ],
+  "answer": 2,
+  "why": "She didn't know that she was recording a voice for navigation units.",
+  "section": "satnav"
+ },
+ {
+  "q": "What did Bell Labs' Voder need to speak?",
+  "options": [
+   "A tape",
+   "A keyboard and a trained operator",
+   "A mainframe",
+   "An actor"
+  ],
+  "answer": 1,
+  "why": "Training took about a year. One operator could make it moo.",
+  "section": "making"
+ }
+]

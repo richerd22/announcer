@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Oyez, oyez, oyez",
+  "kind": "Street",
+  "year": "Medieval",
+  "place": "England",
+  "detail": "Town criers' call for attention, from the Anglo-Norman for hear ye. The ancestor of the station announcement.",
+  "source_url": "https://www.countrylife.co.uk/country-life/curious-questions-town-criers-shout-oyez-oyez-oyez-203254"
+ },
+ {
+  "name": "All aboard Milwaukee Road, ten forty-five, The Olympian",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Opening of the call that won Jack Barrowcliffe the U.S. train-calling championship.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "At the third stroke",
+  "kind": "Clock",
+  "year": "1936",
+  "place": "United Kingdom",
+  "detail": "The UK speaking clock's cue for the pips. Australia's clock used it too.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Au quatrième top",
+  "kind": "Clock",
+  "year": "1933",
+  "place": "France",
+  "detail": "At the fourth beep. The French speaking clock's cue, used until the service closed in 2022.",
+  "source_url": "https://saf-astronomie.fr/quelle-heure-est-il/"
+ },
+ {
+  "name": "The number you have reached",
+  "kind": "Phone",
+  "year": "By 1974",
+  "place": "United States",
+  "detail": "Stock opening of a disconnected-number message, assembled from recorded pieces in the Bell System's intercept equipment.",
+  "source_url": "https://elmercat.org/?p=2291"
+ },
+ {
+  "name": "This is a recording",
+  "kind": "Phone",
+  "year": "",
+  "place": "United States",
+  "detail": "Closing line of some disconnected-number messages, including one used by Bell of Pennsylvania.",
+  "source_url": "https://en.wikipedia.org/wiki/Intercept_message"
+ },
+ {
+  "name": "Our menu options have changed",
+  "kind": "Phone",
+  "year": "By 2007",
+  "place": "Phone menus",
+  "detail": "Opening warning on so many company phone lines that a 2007 column was already mocking it.",
+  "source_url": "https://arthurmag.com/2007/09/09/better-living-through-technology-foibles-no-43/"
+ }
+]

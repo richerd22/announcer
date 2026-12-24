@@ -1,0 +1,154 @@
+[
+ {
+  "name": "France",
+  "year": "1933",
+  "number": "3699",
+  "status": "Closed",
+  "detail": "Opened February 14, 1933, at the Paris Observatory. Closed July 1, 2022.",
+  "source_url": "https://observatoiredeparis.psl.eu/l-historique-horloge-parlante.html"
+ },
+ {
+  "name": "United Kingdom",
+  "year": "1936",
+  "number": "123",
+  "status": "Running",
+  "detail": "Began July 24, 1936, in London. The current voice described the working service in November 2024.",
+  "source_url": "https://www.spectator.com.au/?p=10843531"
+ },
+ {
+  "name": "Australia",
+  "year": "1953",
+  "number": "1194",
+  "status": "Closed",
+  "detail": "Closed at midnight on September 30, 2019, after 66 years.",
+  "source_url": "https://www.australiangeographic.com.au/?p=120874"
+ },
+ {
+  "name": "Japan",
+  "year": "1955",
+  "number": "117",
+  "status": "Running",
+  "detail": "Began in Tokyo on June 10, 1955. Still running in August 2024, with no immediate plan to end it.",
+  "source_url": "https://www.jprime.jp/articles/print/33078"
+ },
+ {
+  "name": "Ireland",
+  "year": "About 1970",
+  "number": "1191",
+  "status": "Closed",
+  "detail": "Shut down on August 27, 2018.",
+  "source_url": "https://www.rte.ie/news/ireland/2018/0827/987873-speaking-clock/"
+ },
+ {
+  "name": "Sweden",
+  "year": "1934",
+  "number": "90 510",
+  "status": "Running",
+  "detail": "Known as Fröken Ur. Still answering in July 2024, when compressed audio made callers think she had the month wrong.",
+  "source_url": "https://feber.se/samhalle/froken-ur-har-buggat-ut/469903/"
+ },
+ {
+  "name": "Netherlands",
+  "year": "1934",
+  "number": "0900-8002",
+  "status": "Unclear",
+  "detail": "Known as Tante Cor, after its first voice, Cor Hoogendam. Willi Brill took over in 1969 and Joke van Driessen in 1992.",
+  "source_url": "https://www.cryptomuseum.com/phone/atr/index.htm"
+ },
+ {
+  "name": "Finland",
+  "year": "",
+  "number": "10061",
+  "status": "Unclear",
+  "detail": "Known as Neiti Aika. Still answering in October 2008, in a man's voice.",
+  "source_url": "https://www.kaleva.fi/mihin-neiti-aika-katosi/2202952"
+ },
+ {
+  "name": "Poland",
+  "year": "1936",
+  "number": "",
+  "status": "Running",
+  "detail": "Known as Zegarynka. A July 2026 report said Orange plans to shut it down by the end of 2027.",
+  "source_url": "https://gsmonline.pl/artykuly/orange-wylaczy-kilka-kultowych-uslug"
+ },
+ {
+  "name": "Moscow, Russia",
+  "year": "1937",
+  "number": "100",
+  "status": "Running",
+  "detail": "First voiced by the actor Emmanuil Tobiash. Taking 170,000 to 250,000 calls a day in October 2017.",
+  "source_url": "https://vm.ru/society/298804-vremya-zhenskoe"
+ },
+ {
+  "name": "Austria",
+  "year": "",
+  "number": "0810 00 1503",
+  "status": "Unclear",
+  "detail": "Moved from 1503 in May 2009, when Angelika Lang replaced Renate Fuczik as the voice.",
+  "source_url": "https://www.ots.at/presseaussendung/OTS_20090527_OTS0174/aus-1503-wird-0810-001503-die-neue-zeitansage-ist-da-bild"
+ },
+ {
+  "name": "Slovenia",
+  "year": "",
+  "number": "195",
+  "status": "Unclear",
+  "detail": "A call cost €0.432 from a landline in March 2026.",
+  "source_url": "https://en.wikipedia.org/wiki/Speaking_clock"
+ },
+ {
+  "name": "South Africa",
+  "year": "",
+  "number": "1026",
+  "status": "Unclear",
+  "detail": "Alternates English and Afrikaans.",
+  "source_url": "https://en.wikipedia.org/wiki/Speaking_clock"
+ },
+ {
+  "name": "Belgium",
+  "year": "1941",
+  "number": "078 05 13 00",
+  "status": "Running",
+  "detail": "Under 500 calls a day in January 2020. The French-language number is listed.",
+  "source_url": "https://www.rtbf.be/article/l-horloge-parlante-continue-a-recevoir-pres-de-500-appels-par-jour-10401838"
+ },
+ {
+  "name": "Italy",
+  "year": "1940s",
+  "number": "42161",
+  "status": "Running",
+  "detail": "Run by TIM. In July 2022 the company had no plans to shut it down.",
+  "source_url": "https://www.ilpost.it/2022/07/01/servizio-telefonico-ora-esatta/"
+ },
+ {
+  "name": "New Zealand",
+  "year": "",
+  "number": "0800 MSLTIME",
+  "status": "Running",
+  "detail": "Run by the Measurement Standards Laboratory, which still listed it on an undated page read in December 2026.",
+  "source_url": "https://www.measurement.govt.nz/about-us/official-new-zealand-time"
+ },
+ {
+  "name": "California, United States",
+  "year": "",
+  "number": "",
+  "status": "Closed",
+  "detail": "AT&T ended its time service on September 19, 2007.",
+  "source_url": "https://kqed.org/news/11970139/dialing-pop-corn-once-gave-you-the-time"
+ },
+ {
+  "name": "U.S. Naval Observatory",
+  "year": "",
+  "number": "202-762-1401",
+  "status": "Running",
+  "detail": "Still answering in December 2022, and it gave the temperature too.",
+  "source_url": "https://boingboing.net/2022/12/16/you-can-still-call-a-phone-number-and-be-told-the-time-by-the-u-s-naval-observatory.html"
+ },
+ {
+  "name": "WWV, Colorado",
+  "year": "",
+  "number": "303-499-7111",
+  "status": "Running",
+  "detail": "Telephone access to the government time station. Listed on a page updated in March 2026, at about 1,000 calls a day.",
+  "source_url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/telephone-time-day-service-2"
+ }
+]

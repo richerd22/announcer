@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Jack Barrowcliffe",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Rock Island dispatcher who won the U.S. train-calling championship.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "Joe Lahr",
+  "kind": "Railway",
+  "year": "1935",
+  "place": "Chicago, United States",
+  "detail": "Burlington train caller, runner-up in the 1935 train-calling contest.",
+  "source_url": "https://time.com/archive/6754188/transport-train-callers"
+ },
+ {
+  "name": "Marcel Laporte (Radiolo)",
+  "kind": "Clock",
+  "year": "1933",
+  "place": "France",
+  "detail": "Radio presenter and first voice of the Paris speaking clock, used until 1965.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Henri Thoillière",
+  "kind": "Clock",
+  "year": "1965",
+  "place": "France",
+  "detail": "Postal worker who voiced the second version of the French clock. His identity was long kept secret.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Sylvie Behr",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "France",
+  "detail": "Actress who alternated with an unnamed male actor on the last version of the French clock.",
+  "source_url": "https://syrte.obspm.fr/spip/IMG/pdf/horloge_parlante_l_astronomie.pdf"
+ },
+ {
+  "name": "Jane Cain",
+  "kind": "Clock",
+  "year": "1936",
+  "place": "United Kingdom",
+  "detail": "Exchange operator at Croydon, full name Ethel Jane Cain. First voice of the UK clock, until 1963.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Pat Simmons",
+  "kind": "Clock",
+  "year": "1963",
+  "place": "United Kingdom",
+  "detail": "London telephone exchange supervisor. Second voice of the UK clock, until 1985.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Brian Cobby",
+  "kind": "Clock",
+  "year": "1985",
+  "place": "United Kingdom",
+  "detail": "Actor, and the first man in the job. Third permanent voice of the UK clock, until 2007.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Lenny Henry",
+  "kind": "Clock",
+  "year": "2003",
+  "place": "United Kingdom",
+  "detail": "Comedian who was a temporary voice from March 10 to 23, 2003, for Sport Relief.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-bts-speaking-clock-will-be-80-years-old-1487393"
+ },
+ {
+  "name": "Sara Mendes da Costa",
+  "kind": "Clock",
+  "year": "2007",
+  "place": "United Kingdom",
+  "detail": "Fourth permanent voice of the UK clock, until 2016. Chosen in a BT competition.",
+  "source_url": "https://www.mynewsdesk.com/uk/bt/pressreleases/at-the-third-stroke-dot-dot-dot-the-search-for-the-new-voice-of-the-bt-speaking-clock-begins-1528460"
+ },
+ {
+  "name": "Alan Steadman",
+  "kind": "Clock",
+  "year": "2016",
+  "place": "United Kingdom",
+  "detail": "Retired civil servant from Dundee and fifth permanent voice of the UK clock.",
+  "source_url": "https://www.geo.tv/latest/120247-BT-Speaking-Clock-gets-a-new-voice-at-80"
+ },
+ {
+  "name": "Gordon Gow",
+  "kind": "Clock",
+  "year": "1953",
+  "place": "Australia",
+  "detail": "Paid £100 to record the first mechanized Australian talking clock, nicknamed George.",
+  "source_url": "https://www.australiangeographic.com.au/?p=120874"
+ },
+ {
+  "name": "Richard Peach",
+  "kind": "Clock",
+  "year": "1990",
+  "place": "Australia",
+  "detail": "Broadcaster who voiced the Australian clock from 1990 until it closed in 2019.",
+  "source_url": "https://www.ideas.org.au/blog/times-up-talking-clock.html"
+ },
+ {
+  "name": "Cor Hoogendam",
+  "kind": "Clock",
+  "year": "1934",
+  "place": "Netherlands",
+  "detail": "Voice of the 1934 Dutch speaking clock known as Tante Cor.",
+  "source_url": "https://www.cryptomuseum.com/phone/atr/index.htm"
+ },
+ {
+  "name": "Emmanuil Tobiash",
+  "kind": "Clock",
+  "year": "1937",
+  "place": "Moscow, Russia",
+  "detail": "Actor and first voice of the Moscow speaking clock.",
+  "source_url": "https://vm.ru/society/298804-vremya-zhenskoe"
+ },
+ {
+  "name": "Don Elliott Heald",
+  "kind": "Clock",
+  "year": "1950",
+  "place": "WWV radio, United States",
+  "detail": "Believed to be the original voice of WWV's time announcements, used until August 1991.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "Lee Rodgers",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "WWV radio, United States",
+  "detail": "Chosen because his voice was close to his predecessor's, after listeners complained about a different replacement.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "John Doyle",
+  "kind": "Clock",
+  "year": "1991",
+  "place": "WWV radio, United States",
+  "detail": "Briefly the voice of WWV in 1991. Listeners complained that he sounded unlike his predecessor.",
+  "source_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication250-67.pdf"
+ },
+ {
+  "name": "Mary Moore",
+  "kind": "Phone",
+  "year": "1948",
+  "place": "United States",
+  "detail": "Early Audichron time voice, noted for giving nine and five two syllables each.",
+  "source_url": "https://clickamericana.com/topics/science-technology/call-the-speaking-clock-for-the-time-anytime-1957"
+ },
+ {
+  "name": "Jane Barbe",
+  "kind": "Phone",
+  "year": "1963",
+  "place": "United States",
+  "detail": "Voice of time lines, wrong-number recordings, WWVH and early Octel voicemail. The 1963 start is Boing Boing's date.",
+  "source_url": "https://boingboing.net/2022/12/16/you-can-still-call-a-phone-number-and-be-told-the-time-by-the-u-s-naval-observatory.html"
+ },
+ {
+  "name": "Joanne Daniels",
+  "kind": "Phone",
+  "year": "1950s",
+  "place": "Northern California, United States",
+  "detail": "The time lady of Northern California. Recorded her announcements in one paid session. Died in 2023.",
+  "source_url": "https://kqed.org/news/11853891"
+ },
+ {
+  "name": "Pat Fleet",
+  "kind": "Phone",
+  "year": "1980s",
+  "place": "United States",
+  "detail": "AT&T voice who also recorded many disconnected-number messages. Boing Boing dates her time-line role to 1983.",
+  "source_url": "https://boingboing.net/2022/12/16/you-can-still-call-a-phone-number-and-be-told-the-time-by-the-u-s-naval-observatory.html"
+ },
+ {
+  "name": "Joan Kenley",
+  "kind": "Phone",
+  "year": "By 1996",
+  "place": "Nortel voicemail, North America",
+  "detail": "Actress turned psychologist, nicknamed Meridian Mary for her work on Nortel phone systems.",
+  "source_url": "https://pbxbook.com/vmail/mermail/mermail-faq.html"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "name": "The white zone is for immediate loading and unloading of passengers only",
+  "kind": "Airport",
+  "year": "1980",
+  "place": "Los Angeles International Airport",
+  "detail": "A real curbside announcement, sent up in the opening scene of Airplane!",
+  "source_url": "https://community.southwest.com/t5/Blog/Flashback-Fridays-California-Girls-Meet-quot-Airplane-quot-at/m-p/39589"
+ },
+ {
+  "name": "May I have your attention, please",
+  "kind": "Airport",
+  "year": "",
+  "place": "Airports with Carolyn Hopkins's voice",
+  "detail": "Hopkins told public radio that the introduction is always very important.",
+  "source_url": "https://wnyc.org/story/meet-the-voice-of-hundreds-of-airports-subways-and-theme-parks/"
+ },
+ {
+  "name": "Please stand to the right",
+  "kind": "Airport",
+  "year": "",
+  "place": "Louisville airport's moving walkway",
+  "detail": "Jack Fox's reminder to leave the left side for people who are walking.",
+  "source_url": "https://archive.louisville.com/print/111645"
+ },
+ {
+  "name": "Pull up",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "The ground proximity warning system's instruction to climb at once.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "Terrain, terrain",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said as an aircraft gets too close to the ground.",
+  "source_url": "https://www.aviationtoday.com/2006/04/01/terrain-avoidance-technology-what-lies-ahead/"
+ },
+ {
+  "name": "Too low, gear",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said when an aircraft is near the ground without its landing gear down.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "Don't sink",
+  "kind": "Cockpit",
+  "year": "1970s",
+  "place": "Airliners",
+  "detail": "Said when an aircraft loses height just after take-off.",
+  "source_url": "https://migflug.com/afterburner/gpws-taws-egpws-explained-pull-up-terrain-warning-don-bateman/"
+ },
+ {
+  "name": "Bingo, bingo",
+  "kind": "Cockpit",
+  "year": "About 1996",
+  "place": "F/A-18 Hornet",
+  "detail": "A fuel call, in Leslie Shook's voice. She explains it as half the fuel gone.",
+  "source_url": "https://www.npr.org/transcripts/471077856"
+ },
+ {
+  "name": "We have a small problem. All four engines have stopped",
+  "kind": "Cockpit",
+  "year": "1982",
+  "place": "British Airways flight 009",
+  "detail": "Captain Eric Moody to his passengers. Another published version has the engines failing.",
+  "source_url": "https://www.airlineratings.com/articles/miracle-escape"
+ },
+ {
+  "name": "Turn around when possible",
+  "kind": "Sat nav",
+  "year": "",
+  "place": "TomTom",
+  "detail": "One of the lines Billy Connolly recorded for the company.",
+  "source_url": "https://www.siliconrepublic.com/gear/let-billy-connolly-navigate-you-on-the-tomtom"
+ }
+]

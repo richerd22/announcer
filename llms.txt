@@ -1,0 +1,73 @@
+# The Announcer: whose voice is that at the station, the airport and in your phone?
+
+> An independent, cited guide to the voices that tell strangers what to do: Mind the gap, the speaking clock, train and airport announcers, cockpit warnings, sat navs, Siri and the software replacing them.
+
+Independent cited guide, 14,990 words, 318 sources, updated December 2026. Independent. Not affiliated with any railway, airport, phone company, manufacturer or announcer. General information.
+
+## Sections
+- [A man with a megaphone](https://announcer.cold.fyi/callers/): Before recordings, public announcements needed a person with a good pair of lungs. Railways hired train callers who half sang their lists of towns, tried replacing them with phonographs before the First World War and then hid loudspeakers in the walls. The voice was still usually live. What changed was that its owner could sit down.
+- [At the third stroke](https://announcer.cold.fyi/clock/): Speaking clocks began because people would not stop phoning observatories and telephone exchanges to ask the time. Paris automated the answer in 1933 and drew 140,000 calls on the first day. Countries from Sweden to Japan followed, each with its own voice. Several have hung up since 2018, including the original, while others are still counting.
+- [The number you have reached](https://announcer.cold.fyi/number/): Tens of millions of times a day, Americans used to hear a voice whose owner they couldn't name. A handful of women, several of them based in Atlanta, read out the time, the weather and the bad news about disconnected numbers. The same voices moved into voicemail. Then came the menu, and one of the men who invented it has complained about how it gets used.
+- [Three words for a curved platform](https://announcer.cold.fyi/gap/): London began playing a recorded "Mind the gap" at the end of the 1960s, and the voice belonged to the sound engineer, because the actor wanted paying every time. Plenty of people have said it since. One of them, Oswald Laurence, was taken off the air in 2012 and put back in 2013 because his widow missed him. Another lost her contract over a newspaper interview.
+- [The people who say the train is late](https://announcer.cold.fyi/trains/): The voices on British and North American trains belong to a folk singer, a radio newsreader, a car dealership employee, an office assistant and a man from Milwaukee, among others. Few of them set out to do it. Some were paid nothing. What they recorded gets cut up and reassembled by a computer, which is how a British railway station came to apologize 33 times in half an hour.
+- [One voice for a whole country](https://announcer.cold.fyi/world/): France has had the same station voice since the early 1980s and Austria has had the same one since 1979, apart from an experiment with a computer that annoyed people. Moscow uses men in one direction and women in the other. In Madrid, two announcers took a pop star to court and got a written apology. Several of these people have now been turned into software.
+- [The same few people in every airport](https://announcer.cold.fyi/airport/): A large share of the world's airport announcements were read by a handful of people, two of them hired by a company in Louisville, Kentucky. The best-known airport announcement of all, about the white zone, is famous because a comedy hired the real announcers to ruin it. Since 2008 a growing number of airports have decided the nicest thing a loudspeaker can do is shut up.
+- [The voice that tells the pilot off](https://announcer.cold.fyi/cockpit/): Military jets have been talking to their crews since the 1960s, when a singer's voice went into a supersonic bomber on magnetic tape. Pilots gave the voices rude names and, now and then, credit for saving their lives. The theory that women's voices cut through better is older than the evidence, and the evidence doesn't support it very well. The captain's own voice has a history too, most of it borrowed from one man.
+- [Turn around when possible](https://announcer.cold.fyi/satnav/): Cars began giving spoken directions in the late 1980s, and one of the first systems to do it was already apologizing for the driver's mistakes. The voices that followed came from a singer in New York, John Cleese, Homer Simpson and a great many people nobody has named. The famous story about German drivers and a female voice has a respectable author and no paperwork. The people who ended up in the wrong country mostly typed the wrong town.
+- [The people inside the phone](https://announcer.cold.fyi/assistant/): Siri began as the recordings of voice actors who had been hired by another company in 2005 and told little about the job. Amazon has never confirmed who Alexa is, and an author had to work it out by asking around. Meanwhile the United Nations published a report on why so many of these machines sounded like obliging women. Two years later Apple stopped choosing for its American customers.
+- [Two thousand scraps of a sentence](https://announcer.cold.fyi/making/): Most recorded announcements were never spoken as whole sentences. Somebody read out thousands of fragments and a computer lines them up, which is why the voice sometimes lurches in the middle. Newer systems generate the speech instead. Neither helps much if the station echoes, and engineers have a number for how badly it does.
+- [Unexpected voice in the bagging area](https://announcer.cold.fyi/rights/): The voice at the till was an actor, and so was the voice in the lift. Some of these people were paid once for recordings that went on working for years. Then software learned to make new sentences out of old sessions, and the voices began hearing themselves say things they never said. Some have sued. Two well-known cases ended in settlements and a third was frozen by a bankruptcy, so the courts have decided less than the headlines suggest.
+
+## Tools and data
+- Who is the voice? The people behind the announcements: https://announcer.cold.fyi/voices/ (data https://announcer.cold.fyi/voices.json)
+- Famous announcements, word for word, and where they come from: https://announcer.cold.fyi/phrases/ (data https://announcer.cold.fyi/phrases.json)
+- Speaking clocks of the world: which ones still answer: https://announcer.cold.fyi/clocks/ (data https://announcer.cold.fyi/clocks.json)
+- https://announcer.cold.fyi/sections.json, https://announcer.cold.fyi/sources.json, https://announcer.cold.fyi/timeline.json
+- Everything on one page: https://announcer.cold.fyi/all/
+
+## Sister guides
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: how music, film and shows keep time
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

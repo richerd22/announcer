@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1939",
+  "label": "The Voder speaks in New York",
+  "detail": "Bell Labs shows a talking machine played from a keyboard at the World's Fair.",
+  "source_url": "https://www.smithsonianmag.com/smart-news/meet-pedro-voder-first-electronic-machine-talk-180963516/",
+  "era": "Synthetic"
+ },
+ {
+  "date": "1961",
+  "label": "A computer sings \"Daisy Bell\"",
+  "detail": "Bell Labs programs an IBM computer to sing. Accounts differ on the model and the people.",
+  "source_url": "https://en.wikipedia.org/wiki/AI_voice",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2005-07",
+  "label": "Susan Bennett records for ScanSoft",
+  "detail": "She reads phrases four hours a day for a month. Six years later they are Siri.",
+  "source_url": "https://techradar.com/news/phone-and-communications/mobile-phones/how-the-voices-of-siri-discovered-they-were-inside-your-iphone-1308397",
+  "era": "Recorded"
+ },
+ {
+  "date": "2011",
+  "label": "Siri arrives on the iPhone 4s",
+  "detail": "The first American, British and Australian voices come from ScanSoft's library.",
+  "source_url": "https://www.macrumors.com/2017/04/14/siri-susan-bennett-details/",
+  "era": "Digital"
+ },
+ {
+  "date": "2015-07-30",
+  "label": "Tesco drops \"unexpected item in bagging area\"",
+  "detail": "A less talkative male voice replaces Helena Breck's in Britain.",
+  "source_url": "https://uk.finance.yahoo.com/news/tesco-bins-unexpected-item-bagging-115704011.html",
+  "era": "Recorded"
+ },
+ {
+  "date": "2017-09-19",
+  "label": "Siri gets a new American voice",
+  "detail": "iOS 11 brings a voice built from more than 20 hours of recordings.",
+  "source_url": "https://techcrunch.com/2017/09/19/does-siri-sound-different-today-heres-why",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2019-05-22",
+  "label": "UNESCO objects to female defaults",
+  "detail": "Its report, I'd Blush If I Could, asks companies to stop making assistants female by default.",
+  "source_url": "https://businesstech.co.za/news/?p=318394",
+  "era": "Digital"
+ },
+ {
+  "date": "2021-03-31",
+  "label": "Siri stops defaulting to a female voice",
+  "detail": "A test version of iOS 14.5 asks American users to choose.",
+  "source_url": "https://www.macrumors.com/2021/03/31/ios-14-5-new-siri-voices/",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2021-05",
+  "label": "Bev Standing sues over the TikTok voice",
+  "detail": "The voice is changed about two weeks later, and the case is settled that September.",
+  "source_url": "https://amp.cbc.ca/lite/story/1.6024369",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2022-08",
+  "label": "ScotRail's announcements go public",
+  "detail": "More than two hours of station audio is split into 2,440 clips and transcribed by volunteers.",
+  "source_url": "https://www.scottishdailyexpress.co.uk/news/weird-news/scotrail-releases-two-hours-train-27788150",
+  "era": "Digital"
+ },
+ {
+  "date": "2025-05",
+  "label": "ScotRail's AI voice is challenged",
+  "detail": "Gayanne Potter says Iona was made from her recordings without her consent to that use. It is replaced in December.",
+  "source_url": "https://www.railmagazine.com/news/2025/05/28/no-plans-for-scotrail-to-remove-ai-voice-used-on-trains-without-permission",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2025-07-10",
+  "label": "A New York judge rules in Lehrman v. Lovo",
+  "detail": "State-law voice claims may proceed. Federal trademark claims are dismissed. The case is later frozen by Lovo's bankruptcy.",
+  "source_url": "https://www.loeb.com/en/insights/publications/2025/07/lehrman-v-lovo-inc",
+  "era": "Synthetic"
+ }
+]

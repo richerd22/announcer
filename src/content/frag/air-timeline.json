@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1960s",
+  "label": "A bomber learns to talk",
+  "detail": "Joan Elms's taped warnings play to crews of the B-58 Hustler.",
+  "source_url": "https://hushkit.net/2018/02/05/f-15-pilot-shares-the-history-of-bitchin-betty/",
+  "era": "Recorded"
+ },
+ {
+  "date": "1970s",
+  "label": "The F-15 gets Kim Crow",
+  "detail": "McDonnell Douglas adds a voice because pilots react too slowly to warning lights.",
+  "source_url": "https://thereader.mitpress.mit.edu/bitching-betty-speaks-how-talking-machines-got-their-gendered-voices",
+  "era": "Digital"
+ },
+ {
+  "date": "1974",
+  "label": "Airliners must warn about the ground",
+  "detail": "The United States requires ground proximity warning systems on large turbine airliners.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-1998-08-26/html/98-22751.htm",
+  "era": "Recorded"
+ },
+ {
+  "date": "1978",
+  "label": "Schiphol's announcer starts work",
+  "detail": "Meike Baart-Verhaest begins as a live announcer in Amsterdam.",
+  "source_url": "https://news.schiphol.com/this-is-the-voice-of-schiphol-english/",
+  "era": "Live voices"
+ },
+ {
+  "date": "1980",
+  "label": "The white zone argument",
+  "detail": "Airplane! opens with the real LAX announcers falling out over the parking rules.",
+  "source_url": "https://moviefone.com/news/airplane-facts",
+  "era": "Recorded"
+ },
+ {
+  "date": "1982-06-24",
+  "label": "A small problem",
+  "detail": "Captain Eric Moody tells passengers that all four engines have stopped.",
+  "source_url": "https://www.airlineratings.com/articles/miracle-escape",
+  "era": "Live voices"
+ },
+ {
+  "date": "1989-04",
+  "label": "A car gives spoken directions",
+  "detail": "MIT's Back Seat Driver begins running around Boston with a synthesizer and no screen.",
+  "source_url": "https://www.media.mit.edu/speech/old/papers/1989/davis_VNIS89_backseat_driver.pdf",
+  "era": "Synthetic"
+ },
+ {
+  "date": "1998",
+  "label": "Schiphol goes automatic",
+  "detail": "The airport digitizes one native speaker for each language.",
+  "source_url": "https://news.schiphol.com/this-is-the-voice-of-schiphol-english/",
+  "era": "Digital"
+ },
+ {
+  "date": "2002",
+  "label": "Karen Jacobsen says approximately 168 times",
+  "detail": "She records more than 50 hours of speech for a GPS voice. Smithsonian says 2000.",
+  "source_url": "https://languagelog.ldc.upenn.edu/nll/?p=62704",
+  "era": "Synthetic"
+ },
+ {
+  "date": "2005-06-29",
+  "label": "John Cleese joins TomTom",
+  "detail": "The company sells his voice as a download.",
+  "source_url": "https://corporate.tomtom.com/news-releases/news-release-details/tomtom-fishes-out-wanda-ful-deal-john-cleese/",
+  "era": "Digital"
+ },
+ {
+  "date": "2008",
+  "label": "London City goes quiet",
+  "detail": "The airport limits its loudspeakers to essential announcements.",
+  "source_url": "https://airport.h5mag.com/air_mar18/shhhh_is_the_day_of_the_airport_announcer_over",
+  "era": "Digital"
+ },
+ {
+  "date": "2013-01",
+  "label": "Brussels by way of Zagreb",
+  "detail": "A Belgian driver follows her sat nav for two days and arrives in Croatia.",
+  "source_url": "https://www.irishexaminer.com/world/arid-30581283.html",
+  "era": "Synthetic"
+ }
+]
