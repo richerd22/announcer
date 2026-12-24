@@ -4,9 +4,9 @@
 
 ### Who is the voice of British train announcements?
 
-For a generation it was mostly two people, Phil Sayer and Celia Drummond. Sayer's voice was used at many stations from the early 1990s, especially in southern and western England.[^trn-sayer] Drummond was often paired with him.[^trn-sayer]
+For a generation it was mostly two people, Phil Sayer and Celia Drummond. Sayer, a former BBC presenter, was heard on most of the automated systems at stations across the country.[^trn-itvsayer] Drummond was often paired with him.[^trn-sayer]
 
-Drummond had an earlier career. As Celia Humphris she was the lead singer of Trees, a folk rock band.[^trn-celia] Railway staff, less respectful of the talent, called Sayer's voice Metal Mickey.[^trn-sayer] Sayer died in April 2016 and Drummond in January 2021.[^trn-celia][^trn-sayer]
+Drummond had an earlier career. As Celia Humphris she was the lead singer of Trees, a folk rock band.[^trn-celia] Railway staff, less respectful of the talent, called Sayer's voice Metal Mickey.[^trn-sayer] Sayer died in April 2016[^trn-itvsayer] and Drummond in January 2021.[^trn-celia]
 
 In Scotland the station voice was Alison McKay. ScotRail released its whole set of her announcements as one audio file, which volunteers cut into separate clips and transcribed.[^trn-datasette] The files show [how announcements are built](/making/), and what ScotRail did next is [a separate row](/rights/).
 
