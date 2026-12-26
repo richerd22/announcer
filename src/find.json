@@ -1,0 +1,99 @@
+{
+ "name": "The Announcer",
+ "titles": {
+  "airport": "Who is the voice of airport announcements?",
+  "assistant": "The real people behind Siri, Alexa and Google Assistant",
+  "callers": "Town criers and train callers",
+  "clock": "The speaking clock: who voiced it, and does it still work?",
+  "cockpit": "Bitching Betty: cockpit warning voices",
+  "gap": "\"Mind the gap\": the voices of the London Underground",
+  "making": "How automated announcements and text-to-speech are made",
+  "number": "\"The number you have reached\": the voices of the phone",
+  "rights": "Self-checkout voices, AI voice clones and who gets paid",
+  "satnav": "Who is the voice of GPS?",
+  "trains": "The voices of British Rail, New York, Washington and Chicago",
+  "world": "The voices of trains in France, India, Japan and Moscow"
+ },
+ "noticed": [
+  [
+   "Unexpected item in the bagging area",
+   "/rights/#who-is-the-voice-of-unexpected-item-in-the-bagging-area"
+  ],
+  [
+   "Mind the gap",
+   "/gap/#who-first-said-mind-the-gap"
+  ],
+  [
+   "Every airport is the same woman",
+   "/airport/#who-is-the-voice-of-airport-announcements"
+  ],
+  [
+   "I couldn't make out a word",
+   "/making/#why-can-t-i-understand-station-announcements"
+  ],
+  [
+   "She recorded it before phones could talk",
+   "/assistant/#did-susan-bennett-know-she-was-siri"
+  ],
+  [
+   "It told me to drive into a lake",
+   "/satnav/#what-is-the-furthest-a-sat-nav-has-sent-someone-wrong"
+  ],
+  [
+   "Three rising tones, then bad news",
+   "/number/#what-are-the-three-tones-before-the-message"
+  ],
+  [
+   "Pull up. Pull up.",
+   "/cockpit/#why-do-airliners-say-pull-up"
+  ],
+  [
+   "His widow went there to hear his voice",
+   "/gap/#what-is-the-embankment-mind-the-gap-story"
+  ],
+  [
+   "They're so, so sorry",
+   "/trains/#why-do-train-announcements-say-sorry-so-much"
+  ],
+  [
+   "At the third stroke",
+   "/clock/#who-were-the-voices-of-the-uk-speaking-clock"
+  ],
+  [
+   "They recalled a car over a woman's voice?",
+   "/satnav/#did-bmw-really-recall-a-sat-nav-because-it-had-a-woman-s-voice"
+  ]
+ ],
+ "headings": {
+  "clock": {
+   "why-did-france-close-the-original": "Why did France close the original speaking clock?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "rights": [
+   {
+    "at": "who-is-the-voice-in-elevators",
+    "name": "The Hold",
+    "url": "https://hold.cold.fyi/muzak/#why-is-it-called-elevator-music",
+    "text": "Why is it called elevator music?"
+   }
+  ],
+  "number": [
+   {
+    "at": "who-invented-the-phone-menu",
+    "name": "The Hold",
+    "url": "https://hold.cold.fyi/queue/#how-long-do-government-phone-lines-keep-people-waiting",
+    "text": "How long do government phone lines keep people waiting?"
+   }
+  ],
+  "clock": [
+   {
+    "at": "what-was-the-first-speaking-clock",
+    "name": "The Chime",
+    "url": "https://chime.cold.fyi/doors/#what-song-does-big-ben-play",
+    "text": "What song does Big Ben play?"
+   }
+  ]
+ }
+}
